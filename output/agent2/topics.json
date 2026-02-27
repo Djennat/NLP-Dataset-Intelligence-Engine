@@ -1,21 +1,58 @@
 {
   "probable_dataset_type": "multilingual_dataset",
   "cluster_sizes": {
-    "4": 6,
-    "2": 2,
-    "1": 78,
-    "3": 11,
-    "0": 29
+    "4": 2,
+    "2": 5,
+    "1": 7,
+    "3": 71,
+    "0": 41
+  },
+  "topics_per_cluster": {
+    "4": [
+      "trump",
+      "time",
+      "people",
+      "president",
+      "news"
+    ],
+    "2": [
+      "pdf",
+      "data",
+      "project",
+      "nlp",
+      "documents"
+    ],
+    "1": [
+      "project",
+      "state",
+      "office",
+      "city",
+      "accounts"
+    ],
+    "3": [
+      "accounting",
+      "financial",
+      "state",
+      "company",
+      "accounts"
+    ],
+    "0": [
+      "accounting",
+      "financial",
+      "accounts",
+      "company",
+      "tax"
+    ]
   },
   "anomalies": {
     "embedding_outliers": [
-      "doc_0",
       "doc_1",
-      "doc_3",
       "doc_4",
       "doc_5",
       "doc_7",
-      "doc_79"
+      "doc_30",
+      "doc_80",
+      "doc_91"
     ]
   }
 }

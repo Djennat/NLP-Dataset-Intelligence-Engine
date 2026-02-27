@@ -2,31 +2,31 @@
   "probable_dataset_type": "multilingual_dataset",
   "total_documents": 126,
   "cluster_sizes": {
-    "4": 6,
-    "2": 2,
-    "1": 78,
-    "3": 11,
-    "0": 29
+    "4": 2,
+    "2": 5,
+    "1": 7,
+    "3": 71,
+    "0": 41
   },
-  "clustering_quality_score": 0.0487,
-  "avg_noise_ratio": 0.036,
+  "clustering_quality_score": 0.0184,
+  "avg_noise_ratio": 0.0353,
   "dialogue_ratio": 0.0,
   "code_ratio": 0.0397,
   "language_distribution": {
     "en": 123,
-    "fr": 1,
     "ca": 1,
-    "ar": 1
+    "ar": 1,
+    "cy": 1
   },
   "anomalies": {
     "embedding_outliers": [
-      "doc_0",
       "doc_1",
-      "doc_3",
       "doc_4",
       "doc_5",
       "doc_7",
-      "doc_79"
+      "doc_30",
+      "doc_80",
+      "doc_91"
     ]
   }
 }

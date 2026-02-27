@@ -1,131 +1,114 @@
-ACCOUNTANT II
-Professional Summary
-Â  Highly analytical, results-driven tax accounting specialist who works quickly and accurately under tight deadlines. Extensive knowledge of
-[Software program]
- .
-Skills
-Account reconciliation specialist
-Advanced bookkeeping skills
-Self-motivated professional
-Budget analysis
-Strong communication skills
-Superior attention to detail
-MS Office Suite
-Work History
-Accountant II
- 
-, 
-09/2013
- 
-to 
-Current
- 
+ACCOUNTANT
+Summary
+Financial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Capable Accountant successful at
+managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of accounting software and processes.
+Highlights
+Account reconciliation expert
+General ledger accounting
+working on SAP tool and HFM
+Account payable Specialist
+Auditing
+Expert in customer relations
+Flexible team player
+Compliance testing knowledge
+Accomplishments
+Achieved cost reduction by eliminating redundant processes.
+Operated computers programmed with accounting software to record, store, and analyze information.
+Extensive experience with Financial Statements audits, reviews, compilations and audits for Governmental organizations (A-133).
+Maintained accurate accounts including cash, inventory, prepaid, fixed assets, accounts payable, accrued expenses and line of credit
+transactions.
+Researched and resolved billing problems that had been previously missed.Reduced the open invoice cycle time from days developing new
+dispute reporting procedures.
+Experience
+Performs routine accounting activities such as maintenance of the general ledger, preparation of various accounting statements and financial
+reports and accounts payable or receivable functions.
+Accounts Receivable experience with focus in Cash Application and/or Adjustments Process day to day AP; to include matching, reviewing
+for proper approvals and G/L coding, researching and entering invoices.
+HFM reporting including balance sheet profit and loss statement etc.
+Run weekly checks, match, mail and file copies.
+Prepare weekly cash requirements report.
+Work closely with other departments and outside vendors.
+Maintain vendor files.
+Assist with month-end account reconciliations and journal entries.
+Cross train with A/R to process invoices and deposits Relies on experience and judgment to plan and accomplish goals.
+May lead and direct the work of others.
 Company Name
  
-â€“ 
-City
- 
-, 
-State
- 
-Individually responsible for creating Standard Operating Procedure manual for Accounting department which is currently being used by the
-employees, new hires, executives and 
-internal as well as external auditors.
-Solely responsible for creating and maintaining a monthly Statistical report that is generated through various banking transaction types, such
-as deposits, withdrawals, payments, different types of loans booked, transfers and the factors affecting membership at the Credit Union.
-I also analyze the report, looking for possible errors, researching the solution to the errors, correcting the errors and preparing the final
-report which is reviewed and utilized by the Board Members, the CEO and other senior staff members to make executive decisions.
-Responsible for reconciling and monitoring complex General Ledger transactions affecting assigned accounts, researching the differences
-and communicating outstanding items to appropriate personnel.
-Responsible for ensuring expenses are coded to appropriate General Ledger accounts and that payments are submitted to vendors in a
-timely manner.
-Responsible for developing and establishing procedures to ensure adequate controls for accounting functions are met.
-Responsible for maintaining Troubled Debt Restructured (TDRs) files for auto loan, credit card loan and mortgage loan accounts and for
-making necessary journal entries to record the recoveries in the books.
-Responsible for recurring journal entries.
-Responsible for maintaining accounting records and reports to ensure compliance using current GAAP principals and company policies.
-Human Resources and Compliance Assistant
- 
-, 
-09/2011
+January 2016
  
 to 
-08/2013
+January 2016
  
+Accountant
+ 
+Maintain of Cash book.
+Maintenance and Finalization of Annual account Preparation of Bank Reconciliation Statement.
+Billing And Realisation From Debtors Verification of Expenditure Bills and Traveling Bills.
+Salary JV Verification.
+Day to day office activity I hereby declare that all the facts mentioned above are true to the best of my knowledge.
 Company Name
  
-â€“ 
-City
- 
-, 
-State
- 
-Assisted HR Generalist in structuring and implementing new procedures and policies for benefits, incentives and new hires.
-Maintained HR files and personnel files for 110 employees.
-Assisted HR Generalist in new hire orientation.
-Processed payroll for 110 employees in bi-weekly basis and prepared monthly, quarterly and yearly payroll report.
-Updated Compliance programs on regular basis.
-Maintained, assigned and tracked progress of completed course work for approximately 110 employees and 6 executives using the Better
-Value and Service (BVS) Learning Management System.
-Worked with Human Resource Specialist, Training Manager and department managers to ensure staff needs are met in line with compliance
-department's strategic goals and federal regulatory requirements.
-General administrative support to the Compliance/Training Manager to include gathering statistical data and the filing of various required
-regulatory reports.
-Track, record, and audit member accounts for money laundering or other suspicious account activities through use of Verafin automated
-anti-money laundering software.
-Accounting Assistant
- 
-, 
-10/2010
+January 2016
  
 to 
-08/2013
+January 2016
  
+Consultant
+ 
+Prepare journal entries and ensure reconciliation are complete.
+Review general ledger to ensure proper accounting is in place Process pay application invoice and payment.
+General ledger Reconcilation and adjusting entries.
+Reconcilation bank account accurately and in a timely manner with attention to unusal items that remain outstanding at monthend.
+Upload bank statement and Bank revaluation in SAP.
+Preparing financial reports in HFM (balance sheet, profit and loss statement, GR 55, Cycle run) Reviewing Balance sheet and profit and
+loss statement.
+Prepaid and accurual booking in monthed.
+Monthend quaterend and year end reporting.
+Intercompany reconciliation.
+ACCOUNTS PAYABLE Vendor creation, edit and reconciliation Stock report preparion Invoice posting and verification in SAP tool.
+Collect and maintain vendor W 9.
+GR/IR 
+clearing Automatic payment run in SAP.
+3 way matching.
+Inventory control and expensing.
+Ixos invoicing with payment.
+Create purchase order.
+Foreign currency Revaluation.
+2)Working 
+as Process Developer (Novartis Canada GL and AP) from 23.
 Company Name
  
-â€“ 
-City
+March 2009
  
-, 
-State
- 
-Responsible for entering approved bills into accounting system and processing checks, Automated Clearing House (ACH) and Electronic
-Funds Transfer (EFT) to make payments.
-Responsible for maintaining vendors' and accounts payable records including 1099's and W-9's.
-Responsible for preparing weekly reimbursement vouchers for business expenses and in charge of Corporate Visa Accounts for managers,
-executives and board members.
-Responsible for processing Share Drafts and Daily Balancing of ending cash totals for all the branches.
-Provided back up support to all the accountant positions and assisted with accounting department projects as needed.
+to 
+December 2012
+Worked in several sub modules of Sap Financials: Accounts receivable, Accounts Payable, General Ledger, Banking.
+Accounts Payable: Automated Payment Program (APP), Invoice Processing, IDOC, MIRO.
+Vendor Master, Customer Master, General Ledger Master data.
+Having good domain experience related to different functional module: Order 2 Cash (OTC), Procure 2 Pay (P2P), Buy 2 Pay (B2P) and
+Invoice 2 Pay (I2P).
+Dash board maintenance, Client handling, Query resolution, Bank Reconciliation.
 Education
-Bachelor of Science
+MBA (Finance and IT) *B.Com(Mgt Hons) Technical Qualifications *SAP FI 
+Module
+Diploma
  
 : 
-Accounting Business Administration
+Computer Application
  
-, 
-5 2011
- 
-University of Maryland University College, Shady Grove Center
- 
-- 
-Accounting Business Administration
-Associate of Arts
- 
-: 
-Business Management
- 
-, 
-5 2009
- 
-Montgomery College
- 
-- 
-Business Management
-Affiliations
-Volunteered at the Cherry Blossom Festival 
-2012 - 2013 Association of Government Accounting (AGA) Scholarship Recipient 2010 Student
-Council Member, Universities at Shady grove 2009 - 2011
+Computer Application
+Personal Information
+Date: 
+Yours Sincerely, 
+Place: 
+Smruti Rekha singh.
+Additional Information
+Date: 
+Yours Sincerely, 
+Place: 
+Smruti Rekha singh.
 Skills
-Accounting, accountant, Accounting Software, accounts payable, administrative support, banking, benefits, bi, Credit, Electronic Funds Transfer,
-filing, General Ledger, Human Resource, HR, MS Access, MS Excel, money, MS Power Point, MS Word, payroll, Peachtree, personnel,
-policies, progress, QuickBooks, reconciling, researching, Sage, strategic
+account reconciliations, accounting, accounts payable, Accounts Receivable, AP, Balance sheet, Bank Reconciliation, Banking, Billing, book,
+Com, Client, edit, Finance, Financials, financial reports, Preparing financial reports, focus, functional, General Ledger, GL, Inventory control,
+process invoices, Invoice Processing, invoicing, MBA, mail, office, Developer, profit and loss statement, coding, reporting, researching, SAP FI,
+SAP

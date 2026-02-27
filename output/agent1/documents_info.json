@@ -1,1766 +1,1514 @@
 [
   {
     "text_id": "doc_0",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Chapter2_DS-BOUSTIL_2025_2.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 13229,
-    "word_count": 1975,
-    "text_sample": "Chapter 02: Setting Up the Python\nEnvironment\n\nIn this chapter, we'll talk about:\n\n¢ |nstalling Python\n\n® Using Anaconda and virtual environments\n\n® Managing packages with pip and conda\n\ne Working in ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Chapter2_DS-BOUSTIL_2025_2.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_0.txt",
-    "hash_md5": "da7adcbe5d1df5b4abd2b868480997af"
-  },
-  {
-    "text_id": "doc_1",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Diplome_Licence.pdf",
-    "format": ".pdf",
-    "language": "fr",
-    "length": 2299,
-    "word_count": 440,
-    "text_sample": "ALV 2 NN CINCINCIN N PN NP N ISP PN NI CINCIN 2N CINCININTINDIN N2 )\nCHPUSE N ICSCH LS LSS N DS N SN SRR SN PSS SN S CSEH S H OGN LGN LV LSRN L LG L L9 Rl L\n\nREPUBLIQUE ALGERIENNE DEMOCRATIQUE ET POPU",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Diplome_Licence.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_1.txt",
-    "hash_md5": "f47c10cedfddbbd076c589b240a5aa9a"
-  },
-  {
-    "text_id": "doc_2",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Fake.csv",
-    "format": ".csv",
-    "language": "en",
-    "length": 62700077,
-    "word_count": 10316953,
-    "text_sample": "title,text,subject,date\n Donald Trump Sends Out Embarrassing New Year’s Eve Message; This is Disturbing,\"Donald Trump just couldn t wish all Americans a Happy New Year and leave it at that. Instead, h",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Fake.csv"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_2.csv",
-    "hash_md5": "edcb323a8ed3e9f4d5d84016553009eb"
-  },
-  {
-    "text_id": "doc_3",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\file_csvv___ - Copie.csv",
-    "format": ".csv",
-    "language": "ca",
-    "length": 22675,
-    "word_count": 626,
-    "text_sample": "doc_id,origin_path,format,extracted_path,lang,words,timestamp\ndoc_0,E:\\Documents\\MY PROJECT AI\\NLP\\agent1\\../data\\Chapter2_DS-BOUSTIL_2025_2.pdf,.pdf,E:\\Documents\\MY PROJECT AI\\NLP\\agent1\\output\\extra",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\file_csvv___ - Copie.csv"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_3.csv",
-    "hash_md5": "2472e44f4015f5052c152f548c1e9c17"
-  },
-  {
-    "text_id": "doc_4",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\file_json___ - Copie.json",
-    "format": ".json",
-    "language": "en",
-    "length": 307,
-    "word_count": 28,
-    "text_sample": "{\n  \"agent\": \"TextIngestionAgent\",\n  \"timestamp\": \"2026-02-21T15:05:07.744032\",\n  \"stats\": {\n    \"total_docs\": 124,\n    \"languages\": [\n      \"ar\",\n      \"fr\",\n      \"en\"\n    ],\n    \"formats\": [\n      ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\file_json___ - Copie.json"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_4.json",
-    "hash_md5": "bc8b1546e6778ba124bae4b78e7fe73e"
-  },
-  {
-    "text_id": "doc_5",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Licence.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 364,
-    "word_count": 92,
-    "text_sample": "g LRl S TR g o 5205 000 AL 124 0 141 9p et oty 570500 S N1 -\n\nSN Tt ALIEES SN e ) 2 BN FA A5 po0s s €10 Bl wes HE Tiaire b 20w s a0l\nQU0 SN G| N N BB ote S8 s aome 55\\ B abime 3518105, -\n\nAewdgerneacy",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\Licence.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_5.txt",
-    "hash_md5": "2357a67f98fc16ffbf430a6113a74dc7"
-  },
-  {
-    "text_id": "doc_6",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\synthetic_emotions.csv",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/synthetic_emotions.csv",
     "format": ".csv",
     "language": "en",
     "length": 3936105,
     "word_count": 663161,
     "text_sample": "text,emotion\n\"As the sun dipped below the horizon, painting hues of orange and pink across the sky, John felt a profound sense of love wash over him. The gentle breeze rustled through the leaves, and ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\synthetic_emotions.csv"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_6.csv",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_0.csv",
     "hash_md5": "b82b0194b78ec95c517bb8ae08b287b3"
   },
   {
-    "text_id": "doc_7",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\مواقيت القطارات لشهر رمضان 2026 (1).pdf",
+    "text_id": "doc_1",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/Chapter2_DS-BOUSTIL_2025_2.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 13243,
+    "word_count": 1980,
+    "text_sample": "Chapter 02: Setting Up the Python\nEnvironment\n\nIn this chapter, we'll talk about:\n\ne Installing Python\n\ne Using Anaconda and virtual environments\n\n¢ Managing packages with pip and conda\n\n¢ Working in ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_1.txt",
+    "hash_md5": "da7adcbe5d1df5b4abd2b868480997af"
+  },
+  {
+    "text_id": "doc_2",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/file_csvv___ - Copie.csv",
+    "format": ".csv",
+    "language": "ca",
+    "length": 22675,
+    "word_count": 626,
+    "text_sample": "doc_id,origin_path,format,extracted_path,lang,words,timestamp\ndoc_0,E:\\Documents\\MY PROJECT AI\\NLP\\agent1\\../data\\Chapter2_DS-BOUSTIL_2025_2.pdf,.pdf,E:\\Documents\\MY PROJECT AI\\NLP\\agent1\\output\\extra",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_2.csv",
+    "hash_md5": "b0d4685fbe54b437e3313fc0b0de207d"
+  },
+  {
+    "text_id": "doc_3",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/file_json___ - Copie.json",
+    "format": ".json",
+    "language": "en",
+    "length": 307,
+    "word_count": 28,
+    "text_sample": "{\n  \"agent\": \"TextIngestionAgent\",\n  \"timestamp\": \"2026-02-21T15:05:07.744032\",\n  \"stats\": {\n    \"total_docs\": 124,\n    \"languages\": [\n      \"ar\",\n      \"fr\",\n      \"en\"\n    ],\n    \"formats\": [\n      ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_3.json",
+    "hash_md5": "8334e27bbc4c769e3bb760d576af3f55"
+  },
+  {
+    "text_id": "doc_4",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/مواقيت القطارات لشهر رمضان 2026 (1).pdf",
     "format": ".pdf",
     "language": "ar",
     "length": 21867,
     "word_count": 3806,
     "text_sample": "وادعيسي وادعيسي وادعيسي البويرة\nGares المحطات27 105 33 35 41 47 51 57 61 B165 67 119 15 71 73 75 B161\n[1] [1] [*] [*] [*] [*] [*] [*] [1] [1] [*] [*] [1] [*] [1] [*] [*]\nAlger الجزائر 6:30 7:30 8:30 9",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\مواقيت القطارات لشهر رمضان 2026 (1).pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_7.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_4.txt",
     "hash_md5": "24aeb28d6c88b73e3bb6b218ef9143ba"
   },
   {
+    "text_id": "doc_5",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACEHC_organization.pdf",
+    "format": ".pdf",
+    "language": "cy",
+    "length": 393,
+    "word_count": 183,
+    "text_sample": "I m a n e  K a d r ir e c o g n i t i o n\nf o r  h e r  o u t s t a n d i n g  e f f o r t s  a n d  l o g i s t i c a l  s u p p o r t  a s  a n  o r g a n i z e r\n o f  t h e  T h i r d  I n t e r n",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_5.txt",
+    "hash_md5": "2b71811094c5930714f3d8711a39f31b"
+  },
+  {
+    "text_id": "doc_6",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/Fake.csv",
+    "format": ".csv",
+    "language": "en",
+    "length": 62700077,
+    "word_count": 10316953,
+    "text_sample": "title,text,subject,date\n Donald Trump Sends Out Embarrassing New Year’s Eve Message; This is Disturbing,\"Donald Trump just couldn t wish all Americans a Happy New Year and leave it at that. Instead, h",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_6.csv",
+    "hash_md5": "edcb323a8ed3e9f4d5d84016553009eb"
+  },
+  {
+    "text_id": "doc_7",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/NASA space.png",
+    "format": ".png",
+    "language": "en",
+    "length": 406,
+    "word_count": 66,
+    "text_sample": " \n \n      \n\n \n \n\nMel.\n\nNa haga\n\nCHALLENGE\n\nThe 2025 NASA International Space Apps Challenge proudly presents this certificate to\n\nImene Kadri\n\nfor outstanding participation and efforts to address\nchal",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_7.txt",
+    "hash_md5": "6ee4472a3c80b2d08ac5da9109c059e4"
+  },
+  {
     "text_id": "doc_8",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\10554236.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 24295,
-    "word_count": 3469,
-    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis within the Department of Defense.\nHighlights\nAccount reconciliations\nResults-oriented\nFinancial repor",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\10554236.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_8.txt",
-    "hash_md5": "194e7174831e4be4eb0efe9d23de9bec"
-  },
-  {
-    "text_id": "doc_9",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\10674770.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 7567,
-    "word_count": 1047,
-    "text_sample": "STAFF ACCOUNTANT\nSummary\nHighly analytical and detail-oriented professional; possessing extensive financial statement background in quality assurance, compliance, auditing,\ncustomer service and regula",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\10674770.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_9.txt",
-    "hash_md5": "03838c246b76065b4c1de7bc00ae6bf2"
-  },
-  {
-    "text_id": "doc_10",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\11163645.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4838,
-    "word_count": 628,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nTo obtain a position in a fast-paced business office environment, demanding a strong organizational, technical, and interpersonal position utilizing\nmy skills and attri",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\11163645.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_10.txt",
-    "hash_md5": "c03f8839680b6a3733075c0ffed85187"
-  },
-  {
-    "text_id": "doc_11",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\11759079.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5986,
-    "word_count": 849,
-    "text_sample": "SENIOR ACCOUNTANT\nExperience\nCompany Name\n \nJune 2011\n \nto \nCurrent\n \nSenior Accountant\n \nCity\n \n, \nState\nPrepare quarterly and annual financial statements for 17 multi-family communities for distribu",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\11759079.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_11.txt",
-    "hash_md5": "990a195961dae687294467974bc4e543"
-  },
-  {
-    "text_id": "doc_12",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12065211.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5622,
-    "word_count": 783,
-    "text_sample": "SENIOR ACCOUNTANT\nProfessional Summary\nSenior accountant who completes accounting activities with accuracy and speed with extensive experience in full life cycle of general ledger\naccounting\nSkills\nAd",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12065211.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_12.txt",
-    "hash_md5": "2fd2e1b9333535adf87d4caf36d564a2"
-  },
-  {
-    "text_id": "doc_13",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12202337.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5301,
-    "word_count": 743,
-    "text_sample": "INVESTMENT ACCOUNTANT\nCareer Focus\nAccomplished and results oriented Investment professional with strong leadership and interpersonal skills who adds energy and value to an\norganization's quest for ex",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12202337.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_13.txt",
-    "hash_md5": "3e5d587ac224e52561677407ef9b1e82"
-  },
-  {
-    "text_id": "doc_14",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12338274.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5959,
-    "word_count": 810,
-    "text_sample": "ACCOUNTANT\nSummary\nTo pursue excellence in the dynamic business world by obtaining a placement allowing me to perform in an environment where honesty, sincerity &\na positive attitude would be valued. ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12338274.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_14.txt",
-    "hash_md5": "104c0b635388f20a153af4363bf80eb9"
-  },
-  {
-    "text_id": "doc_15",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12442909.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4884,
-    "word_count": 656,
-    "text_sample": "ACCOUNTANT\nSummary\nTo utilize my customer relations and management background to obtain a position with a company that places importance on efficiency and\nsuccess. \nEmploy natural leadership and inter",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12442909.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_15.txt",
-    "hash_md5": "dd538f406e04f6fa141c440ba56cf4d1"
-  },
-  {
-    "text_id": "doc_16",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12780508.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 7545,
-    "word_count": 994,
-    "text_sample": "ACCOUNTANT II\nAccomplishments\nMilitary Training Certificate, 2005; PNC Conversation: Deep Dive into Savings and Investment training 2012; Operational and Soundness\nTraining 2013; Employee of the month",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12780508.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_16.txt",
-    "hash_md5": "f50bbe321593d1d6be3b0af5765b3623"
-  },
-  {
-    "text_id": "doc_17",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12802330.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6464,
-    "word_count": 817,
-    "text_sample": "LEAD ACCOUNTANT\nHighlights\nQuickBooks, Peachtree, In-house Accounting Systems and Financial Reporting, MAS 90, FAR, WAWF, Great Plains, Integration\nManager, FRx reporting.\nHyperion Workspace, Planning",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\12802330.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_17.txt",
-    "hash_md5": "fb5a56cb72abf5e0726ecef1f0640b47"
-  },
-  {
-    "text_id": "doc_18",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13072019.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6155,
-    "word_count": 830,
-    "text_sample": "PROJECT ACCOUNTANT\nCareer Focus\nDedicated and focused \nprofessional\n \nwho excels at prioritizing, completing multiple tasks simultaneously and following through to achieve project\ngoals. Seeking a rol",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13072019.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_18.txt",
-    "hash_md5": "48e9ad193cc3ff6095f58f9fa9809f43"
-  },
-  {
-    "text_id": "doc_19",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13130984.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4104,
-    "word_count": 510,
-    "text_sample": "ACCOUNTANT\nSummary\nInnovative Accountant proficient in extracting financial data from various reporting systems and suggesting key operational changes.\nSkills\nBudget forecasting expertise\nAnalytical r",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13130984.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_19.txt",
-    "hash_md5": "e7132cd8525acb8f06ce0864d1f65b7e"
-  },
-  {
-    "text_id": "doc_20",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13294301.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4858,
-    "word_count": 632,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nEmerging accounting professional ready to develop career foundation with expanding operation. Dedicated to keeping records accurate and\ncontrols tight to meet all busin",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13294301.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_20.txt",
-    "hash_md5": "3030a37a3e2e45fc3761061c0d7ceb7a"
-  },
-  {
-    "text_id": "doc_21",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13491889.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5145,
-    "word_count": 687,
-    "text_sample": "ACCOUNTANT\nSummary\nResults-oriented accountant with strong work ethic and over four years of experience.Â \n Successful at managing multiple projects and consistently\nmeeting deadlines under pressure. ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13491889.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_21.txt",
-    "hash_md5": "405b194b2bede502f93448e82c72cb05"
-  },
-  {
-    "text_id": "doc_22",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13701259.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6696,
-    "word_count": 876,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\nSenior Accounting Professional with extensive experience in various areas of accounting and finance.Â  Visionary with strategic analytical skills.Â \nPractical, articulate and",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\13701259.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_22.txt",
-    "hash_md5": "a6c08059493227c850f702dafabb9135"
-  },
-  {
-    "text_id": "doc_23",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14055988.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4792,
-    "word_count": 618,
-    "text_sample": "ACCOUNTANT III\nSummary\nTalented \nAccountant\n Â employing creative teaching strategies to engage students fully in the learning process. \nA highly motivated Accounting\nprofessional with a verifiable re",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14055988.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_23.txt",
-    "hash_md5": "0868b20d989821a80d4d2fdfd8db7c5a"
-  },
-  {
-    "text_id": "doc_24",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14126433.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6384,
-    "word_count": 823,
-    "text_sample": "SUPERVISOR ACCOUNTANT\nProfessional Summary\nAbility to work in a fast paced, deadline driven environment, independently or as a team.\nCore Qualifications\nMicrosoft Office, advanced Excel, PowerPoint, M",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14126433.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_24.txt",
-    "hash_md5": "c1172dacc7877afb72ca1a013fad5b83"
-  },
-  {
-    "text_id": "doc_25",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14224370.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 3174,
-    "word_count": 425,
-    "text_sample": "ACCOUNTANT\nSummary\nDegreed accountant with more than 10 years of diversified accounting experience seeking accounting position at a well-established company in\nHouston\nHighlights\nTeam-oriented\nDetail-",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14224370.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_25.txt",
-    "hash_md5": "f40a618dba80b2aa5626b96c20475c3b"
-  },
-  {
-    "text_id": "doc_26",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14449423.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 7580,
-    "word_count": 982,
-    "text_sample": "STAFF ACCOUNTANT\nProfessional Profile\nTo advance in professional and personal experiences within Finance, Tax Accounting and Management To obtain a Staff Accountant position that\nwill enable me to per",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14449423.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_26.txt",
-    "hash_md5": "e230fd746842b27c03bfcdf3900a537b"
-  },
-  {
-    "text_id": "doc_27",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14470533.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6416,
-    "word_count": 838,
-    "text_sample": "ACCOUNTANT\nSummary\nBookkeeper with strong technical proficiency and commitment to accuracy in financial data entry and financial record keeping. Desires an\naccounting position in a positive working en",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14470533.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_27.txt",
-    "hash_md5": "cbcf6fa785c288b3c652a884bdf83f17"
-  },
-  {
-    "text_id": "doc_28",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14491649.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5637,
-    "word_count": 743,
-    "text_sample": "ACCOUNTANT\nSummary\nFlexibleÂ accountant who adapts seamlessly to constantly evolving accounting processes and technology. \nSeasoned staff accountant with ten year\nbackground inÂ accounting. Core compe",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14491649.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_28.txt",
-    "hash_md5": "c27beffe0c9e7aebe930d5e27c4d8a82"
-  },
-  {
-    "text_id": "doc_29",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14496667.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5097,
-    "word_count": 681,
-    "text_sample": "ACCOUNTANT I\nSummary\nA business management graduate with significant experience in disability services, human resources and finance department; seeking to apply my\nabilities to position in a human res",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\14496667.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_29.txt",
-    "hash_md5": "f6dd1045e0c1cc483cb121bad5f84068"
-  },
-  {
-    "text_id": "doc_30",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15289348.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 8629,
-    "word_count": 1201,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\nExperienced Senior Corporate Accountant dedicated to accounting and financial excellence, seeking to utilize skills and in-depth expertise in\nAccounting (GAAP), General Ledge",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15289348.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_30.txt",
-    "hash_md5": "15baa36db64ff4c246fea421ab913454"
-  },
-  {
-    "text_id": "doc_31",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15363277.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6743,
-    "word_count": 928,
-    "text_sample": "ACCOUNTANT\nSummary\nSenior-Level IT Finance Management Professional Highly knowledgeable, dedicated and ethical Senior-Level IT Management Professional,\ncredited with 20 years of expertise in all facet",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15363277.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_31.txt",
-    "hash_md5": "1089e27070e2cac2e63237caa6e8ac2f"
-  },
-  {
-    "text_id": "doc_32",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15592167.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5104,
-    "word_count": 687,
-    "text_sample": "FINANCIAL ACCOUNTANT\nSummary\nCPA Financial Accountant specializing in financial reporting and analysis. Successful at managing multiple licensing and royalty reporting with\ninternational corporations,",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15592167.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_32.txt",
-    "hash_md5": "5486c6aa3424b2eba38e1bd20fb7a738"
-  },
-  {
-    "text_id": "doc_33",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15821633.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6474,
-    "word_count": 862,
-    "text_sample": "ACCOUNTANT\nSummary\nResults driven and award winning accounting and auditing professional with over ten years of experience. \nMotivated team leader and excellent\nmentor. \nExceptional skills in: General",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15821633.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_33.txt",
-    "hash_md5": "291e96efef9969e56eb6e6e98de4f272"
-  },
-  {
-    "text_id": "doc_34",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15906625.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5787,
-    "word_count": 775,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nCurrent Accountant with the City of Alexandria with over 15 years experience in the accounting industry. Knowledge in governmental accounting\nprocedures, financial stat",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\15906625.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_34.txt",
-    "hash_md5": "9470eafdd9d1f84b1b038f3faa19390f"
-  },
-  {
-    "text_id": "doc_35",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\16237710.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5891,
-    "word_count": 838,
-    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Well-informed accountant adept at\nsupplying quick responses to fin",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\16237710.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_35.txt",
-    "hash_md5": "6427c5a416bd89a4102faef63059e832"
-  },
-  {
-    "text_id": "doc_36",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\17306905.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 13287,
-    "word_count": 1825,
-    "text_sample": "SENIOR ACCOUNTANT\nExperience\nSenior Accountant\n \n, \n01/2019\n \nto \nCurrent\n \nCompany Name\n \nâ€“ \nCity\n \n, \nState\n \nWork with business clients on preparation of payroll tax returns, income tax returns.\n",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\17306905.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_36.txt",
-    "hash_md5": "d772a299fb82d3e019fdccc283c73cdc"
-  },
-  {
-    "text_id": "doc_37",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\17407184.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5286,
-    "word_count": 671,
-    "text_sample": "ACCOUNTANT\nSummary\nEnthusiastic, knowledgeable professional with experience and proven success in program and project management, online and instructor led\ndesign, development and facilitation. Outsta",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\17407184.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_37.txt",
-    "hash_md5": "ccfe675d355224464bdaef6107c3cedc"
-  },
-  {
-    "text_id": "doc_38",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\17556527.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 8216,
-    "word_count": 1147,
-    "text_sample": "ACCOUNTANT\nSummary\nGeneral accounting procedures ***Accounts Payables * Costing ** Billing & Accounts Receivables * Cash Management * Bank Reconciliation\n***Payroll Management * Finalisation of accoun",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\17556527.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_38.txt",
-    "hash_md5": "17d4246929727e1ce98bb369395b745e"
-  },
-  {
-    "text_id": "doc_39",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18132924.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6649,
-    "word_count": 856,
-    "text_sample": "ACCOUNTANT\nExecutive Profile\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes. Te",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18132924.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_39.txt",
-    "hash_md5": "ad5c18fa3e6c7f48fe8b609ff0d5dcba"
-  },
-  {
-    "text_id": "doc_40",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18365791.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 1641,
-    "word_count": 205,
-    "text_sample": "ACCOUNTANT\nSummary\nSelf-motivated \nAccountant\n â€‹\n \nÂ offering a strong work ethic and determination to complete tasks in a timely manner. Accurate and detail-\noriented with extensive bookkeeping and",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18365791.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_40.txt",
-    "hash_md5": "0471e32b7de5a23e2d719e25b2f73e4c"
-  },
-  {
-    "text_id": "doc_41",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18569929.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4210,
-    "word_count": 544,
-    "text_sample": "PAYROLL ACCOUNTANT\nSummary\nSixteen years experience reconciling the general ledger system, four years experience in accounts payable and eleven years experience in accounts\nreceivable. Good organizati",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18569929.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_41.txt",
-    "hash_md5": "923a57d3e2f5cb433a867d90e2d68df8"
-  },
-  {
-    "text_id": "doc_42",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18635654.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 3363,
-    "word_count": 449,
-    "text_sample": "GENERAL ACCOUNTANT\nProfessional Summary\nI have around 6 years experiences in the field of Accounting & banking works, with Egyptians and foreign companies, I'm really honored to\nintroduce myself as a ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18635654.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_42.txt",
-    "hash_md5": "68ffd2a2e2788cee607e290e3a968815"
-  },
-  {
-    "text_id": "doc_43",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18669563.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4357,
-    "word_count": 594,
-    "text_sample": "PROJECT ACCOUNTANT\nProfessional Summary\nObtain a position in a professional organization where I can apply my skills and loyalty in exchange for career guidance, training and opportunity\nfor advanceme",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\18669563.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_43.txt",
-    "hash_md5": "a59746d3beb0f85266675bdfb4c4b702"
-  },
-  {
-    "text_id": "doc_44",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\19446337.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5847,
-    "word_count": 747,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\nWell-qualified and detail-oriented Accounting Professional with over 3 years of successful experience in positions of increasing responsibilities and\nduties.Capable of managi",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\19446337.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_44.txt",
-    "hash_md5": "16c43e952d903529659dc507c7cf2973"
-  },
-  {
-    "text_id": "doc_45",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\19545827.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6919,
-    "word_count": 927,
-    "text_sample": "ACCOUNTANT\nHighlights\n-Soft Skills: Public Speaking, Public Relations, Team Building, Project Management, Procedure writing, Staff Supervision and Management,\nAbility to interface with professionals o",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\19545827.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_45.txt",
-    "hash_md5": "1c9679b1434da4ec4aae7db190254919"
-  },
-  {
-    "text_id": "doc_46",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20082776.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5133,
-    "word_count": 685,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\n11 + years experience in the accounting profession. Bachelors Degree - in Accounting and studying for CPA license. Managed tax preparation\nand filing for 25 diverse companies",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20082776.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_46.txt",
-    "hash_md5": "a364a41b1233523f253f18d7a03f6f66"
-  },
-  {
-    "text_id": "doc_47",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20253563.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5023,
-    "word_count": 674,
-    "text_sample": "ACCOUNTANT\nSummary\n15 \nYears of experience in \nAccount receivable and Account payable field and other related accounting functions. STRENGTHS: . \nDetail oriented\nwith ability to maintain high level of",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20253563.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_47.txt",
-    "hash_md5": "050be31559b100d6c978ba4dad09ca21"
-  },
-  {
-    "text_id": "doc_48",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20345168.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 3632,
-    "word_count": 467,
-    "text_sample": "STAFF ACCOUNTANT\nSummary\nSkilledÂ Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes.Â Addi",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20345168.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_48.txt",
-    "hash_md5": "3f116f4b821ea88d70da5b204a7d4216"
-  },
-  {
-    "text_id": "doc_49",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20393721.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5644,
-    "word_count": 718,
-    "text_sample": "ACCOUNTANT\nSkills\nQuickBooks, Sage, Lacerte, and Intuit ProSeries (well-rounded on the applications and functions), Microsoft Suite (Word (Advanced), Excel\n(formulas, Vlookups, Pivot tables, and Data ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20393721.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_49.txt",
-    "hash_md5": "74a3ed8b722c0ed21e7c04e19b2fe5ac"
-  },
-  {
-    "text_id": "doc_50",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20624984.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4820,
-    "word_count": 644,
-    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Capable Accountant successful at\nmanaging multiple projects and co",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\20624984.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_50.txt",
-    "hash_md5": "bf8845ad6b84e1cdbaa473007d154c5b"
-  },
-  {
-    "text_id": "doc_51",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21031285.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5680,
-    "word_count": 759,
-    "text_sample": "ACCOUNTANT\nHighlights\nMicrosoft Office : Intermediate in all the Microsoft Office components( Excel, Word, PowerPoint, Outlook and Access); Very familiar with (\nMacros, V-look ups, SQL, calculating fo",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21031285.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_51.txt",
-    "hash_md5": "305a13eb2a6db1225d55a2040baaca24"
-  },
-  {
-    "text_id": "doc_52",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21338490.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5098,
-    "word_count": 648,
-    "text_sample": "Summary\nI have many years of experience in accounting and finance including: audit, financial analysis, bank reconciliations, accounts payables/receivables,\nfinancial statements, month and year end re",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21338490.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_52.txt",
-    "hash_md5": "c3a1172121fe84e09796eca9a454ccf4"
-  },
-  {
-    "text_id": "doc_53",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21763056.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5695,
-    "word_count": 750,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nTo obtain a challenging position in a professional and dynamic environment while utilizing my skills and experience to further my career in\naccounting.\nCore Qualificati",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21763056.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_53.txt",
-    "hash_md5": "db7bffee90d5c5a3c0f1421b52b23268"
-  },
-  {
-    "text_id": "doc_54",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21794875.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6014,
-    "word_count": 806,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nBilingual, accounting professional with additional expertise in automated systems and general ledger. An analytical, detail-oriented, organized\nplanner who performs wel",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21794875.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_54.txt",
-    "hash_md5": "d2961f18d3e5995b739712d9436c9f78"
-  },
-  {
-    "text_id": "doc_55",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21853199.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5537,
-    "word_count": 737,
-    "text_sample": "STAFF ACCOUNTANT\nSummary\nProfessional accountant with an outstanding work ethic and integrity seeking to make a valuable contribution utilizing strong analytical,\norganizational, communication, and co",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\21853199.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_55.txt",
-    "hash_md5": "7ce14cf1b76f13f719b91deff5c77f00"
-  },
-  {
-    "text_id": "doc_56",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\22465498.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 7670,
-    "word_count": 992,
-    "text_sample": "ASSISTANT ACCOUNTANT\nSummary\nAccountant/Business Consultant Objectives; Dynamic, creative and proactive Accountant seeking a long-term opportunity within the business\ncommunity, where my professional,",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\22465498.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_56.txt",
-    "hash_md5": "1c2c2ad31b96ef4c67276741848278df"
-  },
-  {
-    "text_id": "doc_57",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\22925443.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5145,
-    "word_count": 652,
-    "text_sample": "ACCOUNTANT HELPER\nSummary\nSeeking a position as an accountant, utilizing knowledge of general accounting procedures in order to assist the office with its periodic accounting\nprocesses.\nHighlights\nMic",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\22925443.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_57.txt",
-    "hash_md5": "bd46b54cbba3b47a96f1e7545c99019c"
-  },
-  {
-    "text_id": "doc_58",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23139819.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6832,
-    "word_count": 863,
-    "text_sample": "ACCOUNTANT\nSummary\nAccomplished professional with exceptional skills developed in diverse and demanding business settings, delivering outstanding operational and\nfinancial performance. Has comprehensi",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23139819.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_58.txt",
-    "hash_md5": "843bb57ac496db487c28af9a7c928616"
-  },
-  {
-    "text_id": "doc_59",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23246831.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5636,
-    "word_count": 693,
-    "text_sample": "BILLING ACCOUNTANT\nSummary\nDetail-oriented billing professional with 11+ years experience applying exceptional customer service and resolving complex billing issues.\nHighlights\nSelf-starter\nProblem re",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23246831.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_59.txt",
-    "hash_md5": "b3015344968e6daf893b3575f3ea0647"
-  },
-  {
-    "text_id": "doc_60",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23387174.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5963,
-    "word_count": 783,
-    "text_sample": "GENERAL ACCOUNTANT\nSummary\n16+ Years Experienced professional in Accounting and Finance seeking an opportunity: Special interest including an Accountant, Assistant\nController position.\nExperienced dyn",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23387174.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_60.txt",
-    "hash_md5": "09f46b0ddd0a1c60383ae7e68c6f1cea"
-  },
-  {
-    "text_id": "doc_61",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23416654.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5312,
-    "word_count": 712,
-    "text_sample": "CONTRACT ACCOUNTANT\nSummary\nMore than ten years of progressive experience in manufacturing accounting\nCurrently preparing for CMA exam; CPA eligible\nStrong motivator and morale builder with a positive",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23416654.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_61.txt",
-    "hash_md5": "c67fb30a9c735accb632a6bc94fb3730"
-  },
-  {
-    "text_id": "doc_62",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23438112.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4935,
-    "word_count": 636,
-    "text_sample": "SENIOR ACCOUNTANT\nProfessional Summary\nDetail-oriented Accountant with 11 years effectively maintaining accurate accounting information for large-scale financial organizations.\nSkills\nStrong communica",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23438112.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_62.txt",
-    "hash_md5": "902bb229a507edb065abca94fbaf7161"
-  },
-  {
-    "text_id": "doc_63",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23513618.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5839,
-    "word_count": 761,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nResults-oriented and organized bilingual accounting and finance professional with 10 + years extensive and diverse accounting, auditing, and\nfinance experience. \nExperi",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23513618.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_63.txt",
-    "hash_md5": "9ac28ef9c2ad3f8e4d8e4fd9e53cbf75"
-  },
-  {
-    "text_id": "doc_64",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23636277.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6507,
-    "word_count": 859,
-    "text_sample": "ACCOUNTANT\nSummary\nTo achieve a job as an Accountant that utilizes my accounting, communication, analytical & leadership skills.\nHighlights\nMS Office (Excel, Word, PowerPoint), SAP R/3, Adobe Reader, ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23636277.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_64.txt",
-    "hash_md5": "f643ac16cba781062c9f6bc3b1bce255"
-  },
-  {
-    "text_id": "doc_65",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23734441.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6277,
-    "word_count": 848,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nSkills\nWork History\n06/2012\n \nto \nCurrent\nAccountant\n \nCompany Name\n \nâ€“ \nCity\n \n, \nState\n \nI have a practical knowledge and a thorough understanding of the principles",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\23734441.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_65.txt",
-    "hash_md5": "1cdd971b2f0db82e96c266b4463b73ee"
-  },
-  {
-    "text_id": "doc_66",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24103168.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5210,
-    "word_count": 703,
-    "text_sample": "FINANCIAL ACCOUNTANT\nSummary\nAccomplished accountant and highly skilled controller with 8 years of experience and a keen ability to influence processes integral to company\ngrowth, drive operational ex",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24103168.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_66.txt",
-    "hash_md5": "14c78b43940a6d6408e099d3d18ad5df"
-  },
-  {
-    "text_id": "doc_67",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24294778.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 9104,
-    "word_count": 1219,
-    "text_sample": "STAFF ACCOUNTANT\nSummary\nFlexible Accountant who adapts seamlessly to constantly evolving accounting processes and technologies. \nCommitted to keeping accurate\naccounting records. Possesses a natural ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24294778.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_67.txt",
-    "hash_md5": "2988ed42099f11fc77e8616b42fd3277"
-  },
-  {
-    "text_id": "doc_68",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24703009.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6070,
-    "word_count": 827,
-    "text_sample": "STAFF ACCOUNTANT\nVirginia\n \nFrancis\nSummary\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure.\n \nManaged complex accounting\nfunctions and re",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24703009.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_68.txt",
-    "hash_md5": "85fc2e51ef72490f5b29daac7cb1064f"
-  },
-  {
-    "text_id": "doc_69",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24799301.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 1077,
-    "word_count": 143,
-    "text_sample": "ACCOUNTANT\nSummary\nAccountant for a Medium sized Company\nExperience\n01/2009\n \nto \nCurrent\nAccountant\n \nCompany Name\n \nï¼​ \nCity\n \n, \nState\nHired by their CPA firm to handle all accounting and job cost",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24799301.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_69.txt",
-    "hash_md5": "d4853e9dd2484200061908c4095d623b"
-  },
-  {
-    "text_id": "doc_70",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24817041.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 1999,
-    "word_count": 271,
-    "text_sample": "ACCOUNTANT\nInterests\nBuffalo Creek Golf Club, Rockwall, TX \nMay 2012-August 2012 *Maintain golf carts and driving range\nExperience\n03/2016\n \nto \n03/2018\nAccountant\n \nCompany Name\n \nï¼​ \nCity\n \n, \nStat",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\24817041.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_70.txt",
-    "hash_md5": "d1261c8a9067f5272ec01a34e285a7d1"
-  },
-  {
-    "text_id": "doc_71",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25067742.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 2696,
-    "word_count": 344,
-    "text_sample": "ACCOUNTANT\nSummary\nIf you need someone who delivers sharp results, I can help. Well qualified and results oriented Accounting Professional with over fourteen years of\nsuccessful experience in position",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25067742.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_71.txt",
-    "hash_md5": "52b80c9da36f7004733e488e5f9e4280"
-  },
-  {
-    "text_id": "doc_72",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25127518.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 3465,
-    "word_count": 442,
-    "text_sample": "ACCOUNTANT\nSummary\nExperienced, detail-oriented Accountant who effectively manages multiple projects, and possesses superior organizational and communication\nskills is seeking a challenging position.\n",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25127518.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_72.txt",
-    "hash_md5": "739c66ede65c36d36e9d655f37d31fb6"
-  },
-  {
-    "text_id": "doc_73",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25462793.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 3502,
-    "word_count": 452,
-    "text_sample": "ACCOUNTANT\nSummary\nAccountant with over a decade of diverse professional experience including corporate and small business accounting, tax preparation and\naccounting services. \nDedicated and reliable ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25462793.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_73.txt",
-    "hash_md5": "b02f5c9c7c11c8a9125e1de8b1d22d7d"
-  },
-  {
-    "text_id": "doc_74",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25547145.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6967,
-    "word_count": 910,
-    "text_sample": "SUPERVISOR, ACCOUNTANT\nProfessional Summary\nMotivated sales professional with 10+ years sales representative experience. Customer service and sales expert. Qualified with 10 plus years in\nfast-paced c",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25547145.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_74.txt",
-    "hash_md5": "757427f9136ac1e1f3e402b0e9fb196a"
-  },
-  {
-    "text_id": "doc_75",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25749150.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6175,
-    "word_count": 804,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nInpatient and outpatient records coding specialist with ICD-9, ICD-10 and ASC coding expertise. Familiar with commercial and private insurance\ncarriers. Seeks a positio",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25749150.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_75.txt",
-    "hash_md5": "9bffda44263d7f07da0fb5619d3f72bf"
-  },
-  {
-    "text_id": "doc_76",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25846894.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6117,
-    "word_count": 773,
-    "text_sample": "ACCOUNTANT\nSkills\nTimberline, MRI, YARDI, Peachtree, Peoplesoft, OneSite, QuickBooks Microsoft Word and Excel\nExperience\n07/2014\n \nto \nCurrent\nACCOUNTANT\n \nCompany Name\n \nï¼​ \nCity\n \n, \nState\nI am an ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25846894.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_76.txt",
-    "hash_md5": "9e6bdc497c8f6b9e9b8990a4b7bd0ce9"
-  },
-  {
-    "text_id": "doc_77",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25862026.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5822,
-    "word_count": 753,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\n8+ years of accomplished experience in the field of accounting Team and organizational training from a major global public corporation\nExceptionally fast, efficient and organ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25862026.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_77.txt",
-    "hash_md5": "6b51f5e5c298578ab4c39579b07fdced"
-  },
-  {
-    "text_id": "doc_78",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25867805.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4687,
-    "word_count": 629,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes. \nInsi",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25867805.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_78.txt",
-    "hash_md5": "950989c3af37625284b56f7dbf843fc8"
-  },
-  {
-    "text_id": "doc_79",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25935030.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5583,
-    "word_count": 750,
-    "text_sample": "ACCOUNTANT\nSummary\nReliable Customer Service Representative with extensive track record in demanding sales and account management environments.\nPersonable and responsible Cashier with 2 years in retai",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\25935030.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_79.txt",
-    "hash_md5": "a9ec18d1c16dbf6600bacfada9d4736e"
-  },
-  {
-    "text_id": "doc_80",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\26065877.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5050,
-    "word_count": 651,
-    "text_sample": "SENIOR ACCOUNTANT\nhttps://www.linkedin.com/in/angelo-bennett-a2b638106\nProfessional Summary\nTalented Senior Accountant highly effective at solving routine and critical issues across all operational le",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\26065877.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_80.txt",
-    "hash_md5": "d563782124aefeab8baff44ce8167581"
-  },
-  {
-    "text_id": "doc_81",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\26975573.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 8580,
-    "word_count": 1061,
-    "text_sample": "STAFF ACCOUNTANT\nSummary\nEXPERIENCED ACCOUNTANT with more than 15 years of accounting and financial analysis experience. \nExpertise in budgeting and economic\nanalysis, financial reporting, and resourc",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\26975573.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_81.txt",
-    "hash_md5": "9691ddfae0a8701d8b412ce6b4c48178"
-  },
-  {
-    "text_id": "doc_82",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27558837.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4861,
-    "word_count": 740,
-    "text_sample": "STAFF ACCOUNTANT\nExperience\nAugust 2013\n \nto \nCurrent\n \nCompany Name\n \n- \nCity\n \n, \nState\nAccounting Manger \nReport to CFO Manages 4 colleagues.\nThe accounting department consists of 2 Accounting Cler",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27558837.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_82.txt",
-    "hash_md5": "cfdfa91a0818500783b6d35c04e743ac"
-  },
-  {
-    "text_id": "doc_83",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27573855.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6851,
-    "word_count": 917,
-    "text_sample": "CORPORATE ACCOUNTANT\nSummary\nOver 15 years of increasingly responsible experience in general accounting, budgeting and reporting, fixed asset management, project management,\npayroll and income tax pre",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27573855.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_83.txt",
-    "hash_md5": "a1b4ac38626526ce7f58f8135eaa46d0"
-  },
-  {
-    "text_id": "doc_84",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27637576.pdf",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/27637576.pdf",
     "format": ".pdf",
     "language": "en",
     "length": 9004,
     "word_count": 1165,
     "text_sample": "CORPORATE ACCOUNTANT\nSummary\nStrategic and analytical finance professional with \n23\n + years of success in financial reporting, analysis and project management. \nHighly motivated\nprofessional who thri",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27637576.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_84.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_8.txt",
     "hash_md5": "8ab095b567d81d4bc555bf3952454c87"
   },
   {
-    "text_id": "doc_85",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27980446.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5362,
-    "word_count": 710,
-    "text_sample": "ACCOUNTANT\nSummary\nAccounting professional with twenty years of experience in inventory and manufacturing accounting. \nAbility to fill in at a moment's notice, quickly\nmastering new systems, processes",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\27980446.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_85.txt",
-    "hash_md5": "896a7b0d36e70436b62ba0724b30dcb8"
-  },
-  {
-    "text_id": "doc_86",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28298773.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4932,
-    "word_count": 664,
-    "text_sample": "STAFF ACCOUNTANT\nSummary\nProfessional Accountant and Bookkeeper with 12 years of experience with accounts receivable and payable. \nDetail-oriented bookkeeping\nprofessional with 3+ years experience app",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28298773.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_86.txt",
-    "hash_md5": "1f155a689bd3e2dac3dc053a23fd2221"
-  },
-  {
-    "text_id": "doc_87",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28359817.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5983,
-    "word_count": 857,
-    "text_sample": "ACCOUNTANT\nSummary\nTo obtain a challenging and rewarding accounting position that will permit the use of my skills, knowledge and education to maximize my full\npotential while developing additional kn",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28359817.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_87.txt",
-    "hash_md5": "9505318f236d22a8ac4ec50aafff5f50"
-  },
-  {
-    "text_id": "doc_88",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28614791.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5997,
-    "word_count": 849,
-    "text_sample": "ACCOUNTANT III\nSummary\nEnergetic mother of 4 with 10+ years experience in high-level support roles. I am organized, professional and detail-oriented as well as a\ndedicated and focused individual who e",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28614791.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_88.txt",
-    "hash_md5": "fda2ff1973dc7802dbd7334f0e50d8e0"
-  },
-  {
-    "text_id": "doc_89",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28939941.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6814,
-    "word_count": 899,
-    "text_sample": "ACCOUNTANT\nSummary\nCreative, active with a prove ability to manage multiple tasks seeking a position whereby my personal & technical skills can be applied &\ndeveloped. The ability to screen candidates",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28939941.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_89.txt",
-    "hash_md5": "59ecf968b79eee2a3a3c4eb735dbd24f"
-  },
-  {
-    "text_id": "doc_90",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28969385.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5748,
-    "word_count": 739,
-    "text_sample": "VOLUNTEER ACCOUNTANT\nSummary\nCPA candidate with 15+ years of strong financial accounting and audit experience and knowledge of Internal Control, Enterprise Risk\nManagement and GL, PL, BS reconciliatio",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\28969385.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_90.txt",
-    "hash_md5": "5e60d8d435411b4c123ac45773c269f5"
-  },
-  {
-    "text_id": "doc_91",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29050809.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 9078,
-    "word_count": 1201,
-    "text_sample": "ACCOUNTANT II\nSummary\nA Professional Accountant with more than 10 years of full-range, progressive accounting experience in general accounting and financial reporting. I\nhave a solid understanding of ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29050809.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_91.txt",
-    "hash_md5": "64a34760aa62a7011d33314a50ec9abe"
-  },
-  {
-    "text_id": "doc_92",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29456173.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5167,
-    "word_count": 686,
-    "text_sample": "ACCOUNTANT\nSummary\nAccomplished and results-oriented \nfinance professionalÂ \n who consistently meets deadlines and increases department revenue. Highly skilled at\nincreasing productivity through detai",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29456173.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_92.txt",
-    "hash_md5": "cdfaf97687bcb27a8fc36499922e9383"
-  },
-  {
-    "text_id": "doc_93",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29821051.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 8251,
-    "word_count": 1067,
-    "text_sample": "FINANCIAL ACCOUNTANT\nProfessional Summary\nClient-focused Sales Representative with 8+ years of providing solutions to customers. Solid understanding of the [ systems and program\nareas].\nTop producing ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29821051.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_93.txt",
-    "hash_md5": "a522be8293191c1edc953e658e3074ae"
-  },
-  {
-    "text_id": "doc_94",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29999135.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 10436,
-    "word_count": 1413,
-    "text_sample": "STAFF ACCOUNTANT\nTAM\n \nBUI\nProfessional Summary\nTo pursue a challenging and reward career, which will allow me to utilize my background in accounting and business environment Ability to multi-\ntask in",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\29999135.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_94.txt",
-    "hash_md5": "4b6f7929cde76b06ebcb9bfcf2c381ad"
-  },
-  {
-    "text_id": "doc_95",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\30304575.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 8067,
-    "word_count": 1046,
-    "text_sample": "ACCOUNTANT II\nProfessional Summary\nMulti-faceted Financial Professional with solid and progressive experience in all facets of accounting and financial management.\nSkills\nAccounting and Financial Repo",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\30304575.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_95.txt",
-    "hash_md5": "2c04c3e2f2dcd0130b151d24875ca2b7"
-  },
-  {
-    "text_id": "doc_96",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\30361788.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 2228,
-    "word_count": 292,
-    "text_sample": "ACCOUNTANT\nSummary\nInnovative and energetic Accountant proficient in extracting financial data from various reporting systems and suggesting key operational changes\nto establish budgetary stability. H",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\30361788.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_96.txt",
-    "hash_md5": "0c190bcf7c20166a3291a4db9c9584c1"
-  },
-  {
-    "text_id": "doc_97",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\30813919.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6455,
-    "word_count": 836,
-    "text_sample": "ACCOUNTANT\nProfessional Profile\nCertified Accountant with more than 10 years experience working with company financial statements.\nVast experience in preparing tax returns.\nAbility to critically revie",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\30813919.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_97.txt",
-    "hash_md5": "09d153cd40113adb6b7a1ca6bfd77221"
-  },
-  {
-    "text_id": "doc_98",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\31602598.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5157,
-    "word_count": 700,
-    "text_sample": "ACCOUNTANT\nSummary\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes. \nI have 35 y",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\31602598.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_98.txt",
-    "hash_md5": "3fcfa4a8ca425c915abe546c8a5e2206"
-  },
-  {
-    "text_id": "doc_99",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\33527446.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6168,
-    "word_count": 808,
-    "text_sample": "ACCOUNTANT\nSummary\nSeveral years experience in providing information and creating software solutions for business needs and efficiencies. Three plus years experience\nin varying accounting positions. W",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\33527446.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_99.txt",
-    "hash_md5": "6e363b04b4ee794c44f3db4009c5e2af"
-  },
-  {
-    "text_id": "doc_100",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\34198885.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5298,
-    "word_count": 686,
-    "text_sample": "ACCOUNTANT I\nSummary\nFlexible A\n ccountant who adapts seamlessly to constantly evolving accounting processes and technologies.\nHighlights\nStrong communication skills\nEffective time management\nAnalytic",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\34198885.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_100.txt",
-    "hash_md5": "1b890e69658dac5c2443de812a5437ed"
-  },
-  {
-    "text_id": "doc_101",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\34816637.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5137,
-    "word_count": 710,
-    "text_sample": "STAFF ACCOUNTANT\nSkills\nIncome Statement, Balance Sheet, Budget expense vs. Actual Expense, when necessary prepare Income Statements for Special Events \nYearly:\nCompiles information and Assists in pre",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\34816637.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_101.txt",
-    "hash_md5": "04deda8758da400b74666bcca4d04c2d"
-  },
-  {
-    "text_id": "doc_102",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\35554162.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5173,
-    "word_count": 678,
-    "text_sample": "ACCOUNTANT III\nSenior Accountant\nResults oriented accounting professional with 17+ years of progressive experience in a board range of accounting functions. \nSuccessful at\nmanaging multiple projects w",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\35554162.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_102.txt",
-    "hash_md5": "e0109cdd736bbcea9d2d35f52e71211a"
-  },
-  {
-    "text_id": "doc_103",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\36024962.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 1850,
-    "word_count": 233,
-    "text_sample": "GENERAL ACCOUNTANT\nSummary\nTeam-oriented accountant, successful at managing multiple projects and consistently meeting deadlines under Budget forecasting \nExcellent\nmanagerial techniques Account recon",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\36024962.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_103.txt",
-    "hash_md5": "73aabbbb0ff0a532cf5eddbc3107dc53"
-  },
-  {
-    "text_id": "doc_104",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\36425270.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4874,
-    "word_count": 656,
-    "text_sample": "ACCOUNTANT II\nProfessional Summary\nÂ  Highly analytical, results-driven tax accounting specialist who works quickly and accurately under tight deadlines. Extensive knowledge of\n[Software program]\n .\nS",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\36425270.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_104.txt",
-    "hash_md5": "5efbd812d851ac12ed48e30c2bf34615"
-  },
-  {
-    "text_id": "doc_105",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\37370455.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5578,
-    "word_count": 735,
-    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Capable Accountant successful at\nmanaging multiple projects and co",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\37370455.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_105.txt",
-    "hash_md5": "de52d1bd007178002e97298fb8cb227b"
-  },
-  {
-    "text_id": "doc_106",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\37997506.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 7828,
-    "word_count": 1022,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nAccountant with more than 8 years accounting experience with profit making ,non for profit and non-governmental organizations (NGOs). Possess\nsolid knowledge of GAAP, G",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\37997506.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_106.txt",
-    "hash_md5": "2fd93fe38bc9a104bfb369cdaa1ae6ac"
-  },
-  {
-    "text_id": "doc_107",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\38847011.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 6588,
-    "word_count": 885,
-    "text_sample": "STAFF ACCOUNTANT\nProfessional Profile\nTo gain payroll skills\nQualifications\nDeltek Time and Expense 8.1; Costpoint 6.1; ADP\nEnterprise HR 5.0; ADP 5.30; eTime 3A; Ceridian; SAP\nEquity Edge, Acuity 4.1",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\38847011.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_107.txt",
-    "hash_md5": "e3e778dce2ab4d049353a48f16b84f93"
-  },
-  {
-    "text_id": "doc_108",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\39115899.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4873,
-    "word_count": 639,
-    "text_sample": "ACCOUNTANT\nSummary\nPersonable education professional driven to inspire students to achieve personal and academic success.\nHighlights\nKnowledgeable in QuickBooks, SQL, SAP, \nand AS400\nHighly proficient",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\39115899.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_108.txt",
-    "hash_md5": "29a4d81676fc6802b4af8791cf0a12d8"
-  },
-  {
-    "text_id": "doc_109",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\39674178.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5392,
-    "word_count": 706,
-    "text_sample": "STAFF ACCOUNTANT\nExecutive Summary\nMotivated, enthusiastic and cheerful seeking a position that involves community, assisting city residence and positively interacting with people.\nExperienced leader ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\39674178.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_109.txt",
-    "hash_md5": "eaa9d529b97813099f258cac9a93bb46"
-  },
-  {
-    "text_id": "doc_110",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\42487883.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 4929,
-    "word_count": 658,
-    "text_sample": "ACCOUNTANT\nSummary\nA detail oriented, efficient accountant that excels in managing multiple tasks in fast paced environments.Â  A proven track record in meeting\ndeadlines, streamlining processes and p",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\42487883.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_110.txt",
-    "hash_md5": "30b8b7a1c683235fa25a513cf76e9b6d"
-  },
-  {
-    "text_id": "doc_111",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\43685045.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 5016,
-    "word_count": 697,
-    "text_sample": "ACCOUNTANT\nHighlights\nTECHNICAL SKILLS NetSuite, QuickBooks, Excel, Power Point, Mas 90, Oracle\nAccomplishments\nPrimary focus included Small Business Administration loans, and outstanding debts from t",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\43685045.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_111.txt",
-    "hash_md5": "8088ded5a485a488c500ab0fd2e601e1"
-  },
-  {
-    "text_id": "doc_112",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\49204385.pdf",
-    "format": ".pdf",
-    "language": "en",
-    "length": 11493,
-    "word_count": 1523,
-    "text_sample": "CORPORATE ACCOUNTANT\nSummary\nI am a highly motivated, hardworking College Graduate with hands on experiences in daily accounting practices looking to obtain a position with a\ncompany where I can utili",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\49204385.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_112.txt",
-    "hash_md5": "34d56fa2f60f497118f0816c8f0abb85"
-  },
-  {
-    "text_id": "doc_113",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\49997097.pdf",
+    "text_id": "doc_9",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/49997097.pdf",
     "format": ".pdf",
     "language": "en",
     "length": 5252,
     "word_count": 716,
     "text_sample": "STAFF ACCOUNTANT\nSummary\nFlexible Accountant who adapts seamlessly to constantly evolving accounting processes and technologies.\nHighlights\n10 years of practical accounting\nexperience\nPrior Management",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\49997097.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_113.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_9.txt",
     "hash_md5": "a7517d1107c18f2498db3f9d1fda5dc1"
   },
   {
-    "text_id": "doc_114",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\50222417.pdf",
+    "text_id": "doc_10",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/24103168.pdf",
     "format": ".pdf",
     "language": "en",
-    "length": 8688,
-    "word_count": 1155,
-    "text_sample": "STAFF ACCOUNTANT\nProfessional Summary\nI am currently a graduate student in Masters of Science in Finance Management and IT and a CPA candidate with expected completion by the\nend of 2017. I am an Acco",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\50222417.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_114.txt",
-    "hash_md5": "f523473b19fc2d8c8b55e1daf0c8ab89"
+    "length": 5210,
+    "word_count": 703,
+    "text_sample": "FINANCIAL ACCOUNTANT\nSummary\nAccomplished accountant and highly skilled controller with 8 years of experience and a keen ability to influence processes integral to company\ngrowth, drive operational ex",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_10.txt",
+    "hash_md5": "14c78b43940a6d6408e099d3d18ad5df"
   },
   {
-    "text_id": "doc_115",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\53640713.pdf",
+    "text_id": "doc_11",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/13294301.pdf",
     "format": ".pdf",
     "language": "en",
-    "length": 11712,
-    "word_count": 1581,
-    "text_sample": "ACCOUNTANT\nSummary\nCurrently looking for Long Term/Permanent/Contract Opportunity Financial Statement \nManagement Reporting \nCost Accounting Asset\nManagement \nBudgeting & forecasting \nCash Flow Manage",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\53640713.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_115.txt",
-    "hash_md5": "284e9ab470a88bf73931967b7404e2af"
+    "length": 4858,
+    "word_count": 632,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nEmerging accounting professional ready to develop career foundation with expanding operation. Dedicated to keeping records accurate and\ncontrols tight to meet all busin",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_11.txt",
+    "hash_md5": "3030a37a3e2e45fc3761061c0d7ceb7a"
   },
   {
-    "text_id": "doc_116",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\59403481.pdf",
+    "text_id": "doc_12",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/15821633.pdf",
     "format": ".pdf",
     "language": "en",
-    "length": 5839,
-    "word_count": 766,
-    "text_sample": "ACCOUNTANT\nProfessional Summary\nI am an enthusiastic, honest, dedicated and professional individual who has integrity and an ambition to succeed in any given environment. Although\nI have extensive exp",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\59403481.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_116.txt",
-    "hash_md5": "b0abc9d55afec86e00baed13d25a7b8f"
+    "length": 6474,
+    "word_count": 862,
+    "text_sample": "ACCOUNTANT\nSummary\nResults driven and award winning accounting and auditing professional with over ten years of experience. \nMotivated team leader and excellent\nmentor. \nExceptional skills in: General",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_12.txt",
+    "hash_md5": "291e96efef9969e56eb6e6e98de4f272"
   },
   {
-    "text_id": "doc_117",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\62809577.pdf",
+    "text_id": "doc_13",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/30304575.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 8067,
+    "word_count": 1046,
+    "text_sample": "ACCOUNTANT II\nProfessional Summary\nMulti-faceted Financial Professional with solid and progressive experience in all facets of accounting and financial management.\nSkills\nAccounting and Financial Repo",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_13.txt",
+    "hash_md5": "2c04c3e2f2dcd0130b151d24875ca2b7"
+  },
+  {
+    "text_id": "doc_14",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/12338274.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5959,
+    "word_count": 810,
+    "text_sample": "ACCOUNTANT\nSummary\nTo pursue excellence in the dynamic business world by obtaining a placement allowing me to perform in an environment where honesty, sincerity &\na positive attitude would be valued. ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_14.txt",
+    "hash_md5": "104c0b635388f20a153af4363bf80eb9"
+  },
+  {
+    "text_id": "doc_15",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25846894.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6117,
+    "word_count": 773,
+    "text_sample": "ACCOUNTANT\nSkills\nTimberline, MRI, YARDI, Peachtree, Peoplesoft, OneSite, QuickBooks Microsoft Word and Excel\nExperience\n07/2014\n \nto \nCurrent\nACCOUNTANT\n \nCompany Name\n \nï¼​ \nCity\n \n, \nState\nI am an ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_15.txt",
+    "hash_md5": "9e6bdc497c8f6b9e9b8990a4b7bd0ce9"
+  },
+  {
+    "text_id": "doc_16",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/39674178.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5392,
+    "word_count": 706,
+    "text_sample": "STAFF ACCOUNTANT\nExecutive Summary\nMotivated, enthusiastic and cheerful seeking a position that involves community, assisting city residence and positively interacting with people.\nExperienced leader ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_16.txt",
+    "hash_md5": "eaa9d529b97813099f258cac9a93bb46"
+  },
+  {
+    "text_id": "doc_17",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/62809577.pdf",
     "format": ".pdf",
     "language": "en",
     "length": 3758,
     "word_count": 468,
     "text_sample": "PROJECT ACCOUNTANT\nSummary\nQuality-focused accounting professional with over 15 years processing invoices, managing vendors and auditing expense reports. A strong desire\nand ability to \nmaximize profi",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\62809577.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_117.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_17.txt",
     "hash_md5": "b90b025dd04b126e34831e74d3ff7457"
   },
   {
-    "text_id": "doc_118",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\63137898.pdf",
+    "text_id": "doc_18",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/15906625.pdf",
     "format": ".pdf",
     "language": "en",
-    "length": 5398,
-    "word_count": 789,
-    "text_sample": "ACCOUNTANT\nSummary\nFlexible bookkeeper/ accountant who adapts seamlessly to constantly evolving accounting processes and technologies.\nHighlights\nAccount reconciliations\nAccounts Payable/Receivable \nC",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\63137898.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_118.txt",
-    "hash_md5": "f64d0d95de69f6af760ecc3c77c1ceb4"
+    "length": 5787,
+    "word_count": 775,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nCurrent Accountant with the City of Alexandria with over 15 years experience in the accounting industry. Knowledge in governmental accounting\nprocedures, financial stat",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_18.txt",
+    "hash_md5": "9470eafdd9d1f84b1b038f3faa19390f"
   },
   {
-    "text_id": "doc_119",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\75286906.pdf",
+    "text_id": "doc_19",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/15289348.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 8629,
+    "word_count": 1201,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\nExperienced Senior Corporate Accountant dedicated to accounting and financial excellence, seeking to utilize skills and in-depth expertise in\nAccounting (GAAP), General Ledge",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_19.txt",
+    "hash_md5": "15baa36db64ff4c246fea421ab913454"
+  },
+  {
+    "text_id": "doc_20",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/12202337.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5301,
+    "word_count": 743,
+    "text_sample": "INVESTMENT ACCOUNTANT\nCareer Focus\nAccomplished and results oriented Investment professional with strong leadership and interpersonal skills who adds energy and value to an\norganization's quest for ex",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_20.txt",
+    "hash_md5": "3e5d587ac224e52561677407ef9b1e82"
+  },
+  {
+    "text_id": "doc_21",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/22925443.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5145,
+    "word_count": 652,
+    "text_sample": "ACCOUNTANT HELPER\nSummary\nSeeking a position as an accountant, utilizing knowledge of general accounting procedures in order to assist the office with its periodic accounting\nprocesses.\nHighlights\nMic",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_21.txt",
+    "hash_md5": "bd46b54cbba3b47a96f1e7545c99019c"
+  },
+  {
+    "text_id": "doc_22",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/39115899.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4873,
+    "word_count": 639,
+    "text_sample": "ACCOUNTANT\nSummary\nPersonable education professional driven to inspire students to achieve personal and academic success.\nHighlights\nKnowledgeable in QuickBooks, SQL, SAP, \nand AS400\nHighly proficient",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_22.txt",
+    "hash_md5": "29a4d81676fc6802b4af8791cf0a12d8"
+  },
+  {
+    "text_id": "doc_23",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/28614791.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5997,
+    "word_count": 849,
+    "text_sample": "ACCOUNTANT III\nSummary\nEnergetic mother of 4 with 10+ years experience in high-level support roles. I am organized, professional and detail-oriented as well as a\ndedicated and focused individual who e",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_23.txt",
+    "hash_md5": "fda2ff1973dc7802dbd7334f0e50d8e0"
+  },
+  {
+    "text_id": "doc_24",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/29456173.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5167,
+    "word_count": 686,
+    "text_sample": "ACCOUNTANT\nSummary\nAccomplished and results-oriented \nfinance professionalÂ \n who consistently meets deadlines and increases department revenue. Highly skilled at\nincreasing productivity through detai",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_24.txt",
+    "hash_md5": "cdfaf97687bcb27a8fc36499922e9383"
+  },
+  {
+    "text_id": "doc_25",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/21794875.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6014,
+    "word_count": 806,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nBilingual, accounting professional with additional expertise in automated systems and general ledger. An analytical, detail-oriented, organized\nplanner who performs wel",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_25.txt",
+    "hash_md5": "d2961f18d3e5995b739712d9436c9f78"
+  },
+  {
+    "text_id": "doc_26",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/33527446.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6168,
+    "word_count": 808,
+    "text_sample": "ACCOUNTANT\nSummary\nSeveral years experience in providing information and creating software solutions for business needs and efficiencies. Three plus years experience\nin varying accounting positions. W",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_26.txt",
+    "hash_md5": "6e363b04b4ee794c44f3db4009c5e2af"
+  },
+  {
+    "text_id": "doc_27",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/28969385.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5748,
+    "word_count": 739,
+    "text_sample": "VOLUNTEER ACCOUNTANT\nSummary\nCPA candidate with 15+ years of strong financial accounting and audit experience and knowledge of Internal Control, Enterprise Risk\nManagement and GL, PL, BS reconciliatio",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_27.txt",
+    "hash_md5": "5e60d8d435411b4c123ac45773c269f5"
+  },
+  {
+    "text_id": "doc_28",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/28939941.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6814,
+    "word_count": 899,
+    "text_sample": "ACCOUNTANT\nSummary\nCreative, active with a prove ability to manage multiple tasks seeking a position whereby my personal & technical skills can be applied &\ndeveloped. The ability to screen candidates",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_28.txt",
+    "hash_md5": "59ecf968b79eee2a3a3c4eb735dbd24f"
+  },
+  {
+    "text_id": "doc_29",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/35554162.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5173,
+    "word_count": 678,
+    "text_sample": "ACCOUNTANT III\nSenior Accountant\nResults oriented accounting professional with 17+ years of progressive experience in a board range of accounting functions. \nSuccessful at\nmanaging multiple projects w",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_29.txt",
+    "hash_md5": "e0109cdd736bbcea9d2d35f52e71211a"
+  },
+  {
+    "text_id": "doc_30",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25749150.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6175,
+    "word_count": 804,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nInpatient and outpatient records coding specialist with ICD-9, ICD-10 and ASC coding expertise. Familiar with commercial and private insurance\ncarriers. Seeks a positio",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_30.txt",
+    "hash_md5": "9bffda44263d7f07da0fb5619d3f72bf"
+  },
+  {
+    "text_id": "doc_31",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/20082776.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5133,
+    "word_count": 685,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\n11 + years experience in the accounting profession. Bachelors Degree - in Accounting and studying for CPA license. Managed tax preparation\nand filing for 25 diverse companies",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_31.txt",
+    "hash_md5": "a364a41b1233523f253f18d7a03f6f66"
+  },
+  {
+    "text_id": "doc_32",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/24817041.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 1999,
+    "word_count": 271,
+    "text_sample": "ACCOUNTANT\nInterests\nBuffalo Creek Golf Club, Rockwall, TX \nMay 2012-August 2012 *Maintain golf carts and driving range\nExperience\n03/2016\n \nto \n03/2018\nAccountant\n \nCompany Name\n \nï¼​ \nCity\n \n, \nStat",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_32.txt",
+    "hash_md5": "d1261c8a9067f5272ec01a34e285a7d1"
+  },
+  {
+    "text_id": "doc_33",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/36425270.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4874,
+    "word_count": 656,
+    "text_sample": "ACCOUNTANT II\nProfessional Summary\nÂ  Highly analytical, results-driven tax accounting specialist who works quickly and accurately under tight deadlines. Extensive knowledge of\n[Software program]\n .\nS",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_33.txt",
+    "hash_md5": "5efbd812d851ac12ed48e30c2bf34615"
+  },
+  {
+    "text_id": "doc_34",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/75286906.pdf",
     "format": ".pdf",
     "language": "en",
     "length": 5905,
     "word_count": 796,
     "text_sample": "ACCOUNTANT\nSummary\nExperienced, highly motivated work ethic, with results-driven professionalism, recognized for commitment to excellence, and demonstrates\nexpertise in communicating and collaborating",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\75286906.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_119.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_34.txt",
     "hash_md5": "5d10d0f288142dfef31299debee63d65"
   },
   {
-    "text_id": "doc_120",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\78257294.pdf",
+    "text_id": "doc_35",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/22465498.pdf",
     "format": ".pdf",
     "language": "en",
-    "length": 8591,
-    "word_count": 1104,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\nSEASONED PROFESSIONAL WITH A PROVEN ABILITY TO PERFORM CRITICAL ACCOUNTING FUNCTIONS TO MEET\nBUSINESS NEEDS AND ENSURE REGULATORY COMPLIANCE FOR CORPORATIONS IN ENERGY INDUST",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\78257294.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_120.txt",
-    "hash_md5": "3c8d8a55b5a857ac69182a87d1ab8e0e"
+    "length": 7670,
+    "word_count": 992,
+    "text_sample": "ASSISTANT ACCOUNTANT\nSummary\nAccountant/Business Consultant Objectives; Dynamic, creative and proactive Accountant seeking a long-term opportunity within the business\ncommunity, where my professional,",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_35.txt",
+    "hash_md5": "1c2c2ad31b96ef4c67276741848278df"
   },
   {
-    "text_id": "doc_121",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\78403342.pdf",
+    "text_id": "doc_36",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/18132924.pdf",
     "format": ".pdf",
     "language": "en",
-    "length": 6394,
-    "word_count": 867,
-    "text_sample": "ACCOUNTANT\nSummary\nSelf-motivated accountant \noffering a strong work ethic and determination to complete tasks in a timely manner. Accurate and detail-oriented with\nextensive auditing and finance know",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\78403342.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_121.txt",
-    "hash_md5": "e3a85ca9bb60f3b29bea7291e39ca553"
+    "length": 6649,
+    "word_count": 856,
+    "text_sample": "ACCOUNTANT\nExecutive Profile\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes. Te",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_36.txt",
+    "hash_md5": "ad5c18fa3e6c7f48fe8b609ff0d5dcba"
   },
   {
-    "text_id": "doc_122",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\80053367.pdf",
+    "text_id": "doc_37",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25067742.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 2696,
+    "word_count": 344,
+    "text_sample": "ACCOUNTANT\nSummary\nIf you need someone who delivers sharp results, I can help. Well qualified and results oriented Accounting Professional with over fourteen years of\nsuccessful experience in position",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_37.txt",
+    "hash_md5": "52b80c9da36f7004733e488e5f9e4280"
+  },
+  {
+    "text_id": "doc_38",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/43685045.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5016,
+    "word_count": 697,
+    "text_sample": "ACCOUNTANT\nHighlights\nTECHNICAL SKILLS NetSuite, QuickBooks, Excel, Power Point, Mas 90, Oracle\nAccomplishments\nPrimary focus included Small Business Administration loans, and outstanding debts from t",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_38.txt",
+    "hash_md5": "8088ded5a485a488c500ab0fd2e601e1"
+  },
+  {
+    "text_id": "doc_39",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/49204385.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 11493,
+    "word_count": 1523,
+    "text_sample": "CORPORATE ACCOUNTANT\nSummary\nI am a highly motivated, hardworking College Graduate with hands on experiences in daily accounting practices looking to obtain a position with a\ncompany where I can utili",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_39.txt",
+    "hash_md5": "34d56fa2f60f497118f0816c8f0abb85"
+  },
+  {
+    "text_id": "doc_40",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/17407184.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5286,
+    "word_count": 671,
+    "text_sample": "ACCOUNTANT\nSummary\nEnthusiastic, knowledgeable professional with experience and proven success in program and project management, online and instructor led\ndesign, development and facilitation. Outsta",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_40.txt",
+    "hash_md5": "ccfe675d355224464bdaef6107c3cedc"
+  },
+  {
+    "text_id": "doc_41",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23387174.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5963,
+    "word_count": 783,
+    "text_sample": "GENERAL ACCOUNTANT\nSummary\n16+ Years Experienced professional in Accounting and Finance seeking an opportunity: Special interest including an Accountant, Assistant\nController position.\nExperienced dyn",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_41.txt",
+    "hash_md5": "09f46b0ddd0a1c60383ae7e68c6f1cea"
+  },
+  {
+    "text_id": "doc_42",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/21853199.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5537,
+    "word_count": 737,
+    "text_sample": "STAFF ACCOUNTANT\nSummary\nProfessional accountant with an outstanding work ethic and integrity seeking to make a valuable contribution utilizing strong analytical,\norganizational, communication, and co",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_42.txt",
+    "hash_md5": "7ce14cf1b76f13f719b91deff5c77f00"
+  },
+  {
+    "text_id": "doc_43",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/20393721.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5644,
+    "word_count": 718,
+    "text_sample": "ACCOUNTANT\nSkills\nQuickBooks, Sage, Lacerte, and Intuit ProSeries (well-rounded on the applications and functions), Microsoft Suite (Word (Advanced), Excel\n(formulas, Vlookups, Pivot tables, and Data ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_43.txt",
+    "hash_md5": "74a3ed8b722c0ed21e7c04e19b2fe5ac"
+  },
+  {
+    "text_id": "doc_44",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/19545827.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6919,
+    "word_count": 927,
+    "text_sample": "ACCOUNTANT\nHighlights\n-Soft Skills: Public Speaking, Public Relations, Team Building, Project Management, Procedure writing, Staff Supervision and Management,\nAbility to interface with professionals o",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_44.txt",
+    "hash_md5": "1c9679b1434da4ec4aae7db190254919"
+  },
+  {
+    "text_id": "doc_45",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/29821051.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 8251,
+    "word_count": 1067,
+    "text_sample": "FINANCIAL ACCOUNTANT\nProfessional Summary\nClient-focused Sales Representative with 8+ years of providing solutions to customers. Solid understanding of the [ systems and program\nareas].\nTop producing ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_45.txt",
+    "hash_md5": "a522be8293191c1edc953e658e3074ae"
+  },
+  {
+    "text_id": "doc_46",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/14224370.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 3174,
+    "word_count": 425,
+    "text_sample": "ACCOUNTANT\nSummary\nDegreed accountant with more than 10 years of diversified accounting experience seeking accounting position at a well-established company in\nHouston\nHighlights\nTeam-oriented\nDetail-",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_46.txt",
+    "hash_md5": "f40a618dba80b2aa5626b96c20475c3b"
+  },
+  {
+    "text_id": "doc_47",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25862026.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5822,
+    "word_count": 753,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\n8+ years of accomplished experience in the field of accounting Team and organizational training from a major global public corporation\nExceptionally fast, efficient and organ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_47.txt",
+    "hash_md5": "6b51f5e5c298578ab4c39579b07fdced"
+  },
+  {
+    "text_id": "doc_48",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/12780508.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 7545,
+    "word_count": 994,
+    "text_sample": "ACCOUNTANT II\nAccomplishments\nMilitary Training Certificate, 2005; PNC Conversation: Deep Dive into Savings and Investment training 2012; Operational and Soundness\nTraining 2013; Employee of the month",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_48.txt",
+    "hash_md5": "f50bbe321593d1d6be3b0af5765b3623"
+  },
+  {
+    "text_id": "doc_49",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/30361788.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 2228,
+    "word_count": 292,
+    "text_sample": "ACCOUNTANT\nSummary\nInnovative and energetic Accountant proficient in extracting financial data from various reporting systems and suggesting key operational changes\nto establish budgetary stability. H",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_49.txt",
+    "hash_md5": "0c190bcf7c20166a3291a4db9c9584c1"
+  },
+  {
+    "text_id": "doc_50",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/21763056.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5695,
+    "word_count": 750,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nTo obtain a challenging position in a professional and dynamic environment while utilizing my skills and experience to further my career in\naccounting.\nCore Qualificati",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_50.txt",
+    "hash_md5": "db7bffee90d5c5a3c0f1421b52b23268"
+  },
+  {
+    "text_id": "doc_51",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/24703009.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6070,
+    "word_count": 827,
+    "text_sample": "STAFF ACCOUNTANT\nVirginia\n \nFrancis\nSummary\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure.\n \nManaged complex accounting\nfunctions and re",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_51.txt",
+    "hash_md5": "85fc2e51ef72490f5b29daac7cb1064f"
+  },
+  {
+    "text_id": "doc_52",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/27558837.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4861,
+    "word_count": 740,
+    "text_sample": "STAFF ACCOUNTANT\nExperience\nAugust 2013\n \nto \nCurrent\n \nCompany Name\n \n- \nCity\n \n, \nState\nAccounting Manger \nReport to CFO Manages 4 colleagues.\nThe accounting department consists of 2 Accounting Cler",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_52.txt",
+    "hash_md5": "cfdfa91a0818500783b6d35c04e743ac"
+  },
+  {
+    "text_id": "doc_53",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/15592167.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5104,
+    "word_count": 687,
+    "text_sample": "FINANCIAL ACCOUNTANT\nSummary\nCPA Financial Accountant specializing in financial reporting and analysis. Successful at managing multiple licensing and royalty reporting with\ninternational corporations,",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_53.txt",
+    "hash_md5": "5486c6aa3424b2eba38e1bd20fb7a738"
+  },
+  {
+    "text_id": "doc_54",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/36024962.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 1850,
+    "word_count": 233,
+    "text_sample": "GENERAL ACCOUNTANT\nSummary\nTeam-oriented accountant, successful at managing multiple projects and consistently meeting deadlines under Budget forecasting \nExcellent\nmanagerial techniques Account recon",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_54.txt",
+    "hash_md5": "73aabbbb0ff0a532cf5eddbc3107dc53"
+  },
+  {
+    "text_id": "doc_55",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/20253563.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5023,
+    "word_count": 674,
+    "text_sample": "ACCOUNTANT\nSummary\n15 \nYears of experience in \nAccount receivable and Account payable field and other related accounting functions. STRENGTHS: . \nDetail oriented\nwith ability to maintain high level of",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_55.txt",
+    "hash_md5": "050be31559b100d6c978ba4dad09ca21"
+  },
+  {
+    "text_id": "doc_56",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/17306905.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 13287,
+    "word_count": 1825,
+    "text_sample": "SENIOR ACCOUNTANT\nExperience\nSenior Accountant\n \n, \n01/2019\n \nto \nCurrent\n \nCompany Name\n \nâ€“ \nCity\n \n, \nState\n \nWork with business clients on preparation of payroll tax returns, income tax returns.\n",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_56.txt",
+    "hash_md5": "d772a299fb82d3e019fdccc283c73cdc"
+  },
+  {
+    "text_id": "doc_57",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/29999135.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 10436,
+    "word_count": 1413,
+    "text_sample": "STAFF ACCOUNTANT\nTAM\n \nBUI\nProfessional Summary\nTo pursue a challenging and reward career, which will allow me to utilize my background in accounting and business environment Ability to multi-\ntask in",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_57.txt",
+    "hash_md5": "4b6f7929cde76b06ebcb9bfcf2c381ad"
+  },
+  {
+    "text_id": "doc_58",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/16237710.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5891,
+    "word_count": 838,
+    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Well-informed accountant adept at\nsupplying quick responses to fin",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_58.txt",
+    "hash_md5": "6427c5a416bd89a4102faef63059e832"
+  },
+  {
+    "text_id": "doc_59",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/34198885.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5298,
+    "word_count": 686,
+    "text_sample": "ACCOUNTANT I\nSummary\nFlexible A\n ccountant who adapts seamlessly to constantly evolving accounting processes and technologies.\nHighlights\nStrong communication skills\nEffective time management\nAnalytic",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_59.txt",
+    "hash_md5": "1b890e69658dac5c2443de812a5437ed"
+  },
+  {
+    "text_id": "doc_60",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/10554236.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 24295,
+    "word_count": 3469,
+    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis within the Department of Defense.\nHighlights\nAccount reconciliations\nResults-oriented\nFinancial repor",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_60.txt",
+    "hash_md5": "194e7174831e4be4eb0efe9d23de9bec"
+  },
+  {
+    "text_id": "doc_61",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/14496667.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5097,
+    "word_count": 681,
+    "text_sample": "ACCOUNTANT I\nSummary\nA business management graduate with significant experience in disability services, human resources and finance department; seeking to apply my\nabilities to position in a human res",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_61.txt",
+    "hash_md5": "f6dd1045e0c1cc483cb121bad5f84068"
+  },
+  {
+    "text_id": "doc_62",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/18569929.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4210,
+    "word_count": 544,
+    "text_sample": "PAYROLL ACCOUNTANT\nSummary\nSixteen years experience reconciling the general ledger system, four years experience in accounts payable and eleven years experience in accounts\nreceivable. Good organizati",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_62.txt",
+    "hash_md5": "923a57d3e2f5cb433a867d90e2d68df8"
+  },
+  {
+    "text_id": "doc_63",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/30813919.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6455,
+    "word_count": 836,
+    "text_sample": "ACCOUNTANT\nProfessional Profile\nCertified Accountant with more than 10 years experience working with company financial statements.\nVast experience in preparing tax returns.\nAbility to critically revie",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_63.txt",
+    "hash_md5": "09d153cd40113adb6b7a1ca6bfd77221"
+  },
+  {
+    "text_id": "doc_64",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/80053367.pdf",
     "format": ".pdf",
     "language": "en",
     "length": 4725,
     "word_count": 604,
     "text_sample": "GENERAL ACCOUNTANT\nCareer Focus\nTo obtain a position which will allow me to utilize skills I have acquired through my education and work experiences while continuing to expand my\nknowledge. Energetic ",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\80053367.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_122.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_64.txt",
     "hash_md5": "123979867ee9a0f59c94ebde4aa59347"
   },
   {
-    "text_id": "doc_123",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\82649935.pdf",
+    "text_id": "doc_65",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/24294778.pdf",
     "format": ".pdf",
     "language": "en",
-    "length": 5087,
-    "word_count": 696,
-    "text_sample": "SENIOR ACCOUNTANT\nSummary\nA highly competent, motivated, reliable and result-driven Accountant with extensive experience supporting the finance needs of the organization. A\nself-starter and team playe",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\82649935.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_123.txt",
-    "hash_md5": "b0408e7228e8b835fd9e319e8a595adf"
+    "length": 9104,
+    "word_count": 1219,
+    "text_sample": "STAFF ACCOUNTANT\nSummary\nFlexible Accountant who adapts seamlessly to constantly evolving accounting processes and technologies. \nCommitted to keeping accurate\naccounting records. Possesses a natural ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_65.txt",
+    "hash_md5": "2988ed42099f11fc77e8616b42fd3277"
   },
   {
-    "text_id": "doc_124",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\87635012.pdf",
+    "text_id": "doc_66",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/11163645.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4838,
+    "word_count": 628,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nTo obtain a position in a fast-paced business office environment, demanding a strong organizational, technical, and interpersonal position utilizing\nmy skills and attri",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_66.txt",
+    "hash_md5": "c03f8839680b6a3733075c0ffed85187"
+  },
+  {
+    "text_id": "doc_67",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/14055988.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4792,
+    "word_count": 618,
+    "text_sample": "ACCOUNTANT III\nSummary\nTalented \nAccountant\n Â employing creative teaching strategies to engage students fully in the learning process. \nA highly motivated Accounting\nprofessional with a verifiable re",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_67.txt",
+    "hash_md5": "0868b20d989821a80d4d2fdfd8db7c5a"
+  },
+  {
+    "text_id": "doc_68",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/13701259.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6696,
+    "word_count": 876,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\nSenior Accounting Professional with extensive experience in various areas of accounting and finance.Â  Visionary with strategic analytical skills.Â \nPractical, articulate and",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_68.txt",
+    "hash_md5": "a6c08059493227c850f702dafabb9135"
+  },
+  {
+    "text_id": "doc_69",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/27573855.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6851,
+    "word_count": 917,
+    "text_sample": "CORPORATE ACCOUNTANT\nSummary\nOver 15 years of increasingly responsible experience in general accounting, budgeting and reporting, fixed asset management, project management,\npayroll and income tax pre",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_69.txt",
+    "hash_md5": "a1b4ac38626526ce7f58f8135eaa46d0"
+  },
+  {
+    "text_id": "doc_70",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/31602598.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5157,
+    "word_count": 700,
+    "text_sample": "ACCOUNTANT\nSummary\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes. \nI have 35 y",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_70.txt",
+    "hash_md5": "3fcfa4a8ca425c915abe546c8a5e2206"
+  },
+  {
+    "text_id": "doc_71",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/13130984.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4104,
+    "word_count": 510,
+    "text_sample": "ACCOUNTANT\nSummary\nInnovative Accountant proficient in extracting financial data from various reporting systems and suggesting key operational changes.\nSkills\nBudget forecasting expertise\nAnalytical r",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_71.txt",
+    "hash_md5": "e7132cd8525acb8f06ce0864d1f65b7e"
+  },
+  {
+    "text_id": "doc_72",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/14491649.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5637,
+    "word_count": 743,
+    "text_sample": "ACCOUNTANT\nSummary\nFlexibleÂ accountant who adapts seamlessly to constantly evolving accounting processes and technology. \nSeasoned staff accountant with ten year\nbackground inÂ accounting. Core compe",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_72.txt",
+    "hash_md5": "c27beffe0c9e7aebe930d5e27c4d8a82"
+  },
+  {
+    "text_id": "doc_73",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/12802330.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6464,
+    "word_count": 817,
+    "text_sample": "LEAD ACCOUNTANT\nHighlights\nQuickBooks, Peachtree, In-house Accounting Systems and Financial Reporting, MAS 90, FAR, WAWF, Great Plains, Integration\nManager, FRx reporting.\nHyperion Workspace, Planning",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_73.txt",
+    "hash_md5": "fb5a56cb72abf5e0726ecef1f0640b47"
+  },
+  {
+    "text_id": "doc_74",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/14470533.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6416,
+    "word_count": 838,
+    "text_sample": "ACCOUNTANT\nSummary\nBookkeeper with strong technical proficiency and commitment to accuracy in financial data entry and financial record keeping. Desires an\naccounting position in a positive working en",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_74.txt",
+    "hash_md5": "cbcf6fa785c288b3c652a884bdf83f17"
+  },
+  {
+    "text_id": "doc_75",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25127518.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 3465,
+    "word_count": 442,
+    "text_sample": "ACCOUNTANT\nSummary\nExperienced, detail-oriented Accountant who effectively manages multiple projects, and possesses superior organizational and communication\nskills is seeking a challenging position.\n",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_75.txt",
+    "hash_md5": "739c66ede65c36d36e9d655f37d31fb6"
+  },
+  {
+    "text_id": "doc_76",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/10674770.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 7567,
+    "word_count": 1047,
+    "text_sample": "STAFF ACCOUNTANT\nSummary\nHighly analytical and detail-oriented professional; possessing extensive financial statement background in quality assurance, compliance, auditing,\ncustomer service and regula",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_76.txt",
+    "hash_md5": "03838c246b76065b4c1de7bc00ae6bf2"
+  },
+  {
+    "text_id": "doc_77",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/21338490.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5098,
+    "word_count": 648,
+    "text_sample": "Summary\nI have many years of experience in accounting and finance including: audit, financial analysis, bank reconciliations, accounts payables/receivables,\nfinancial statements, month and year end re",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_77.txt",
+    "hash_md5": "c3a1172121fe84e09796eca9a454ccf4"
+  },
+  {
+    "text_id": "doc_78",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23416654.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5312,
+    "word_count": 712,
+    "text_sample": "CONTRACT ACCOUNTANT\nSummary\nMore than ten years of progressive experience in manufacturing accounting\nCurrently preparing for CMA exam; CPA eligible\nStrong motivator and morale builder with a positive",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_78.txt",
+    "hash_md5": "c67fb30a9c735accb632a6bc94fb3730"
+  },
+  {
+    "text_id": "doc_79",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/24799301.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 1077,
+    "word_count": 143,
+    "text_sample": "ACCOUNTANT\nSummary\nAccountant for a Medium sized Company\nExperience\n01/2009\n \nto \nCurrent\nAccountant\n \nCompany Name\n \nï¼​ \nCity\n \n, \nState\nHired by their CPA firm to handle all accounting and job cost",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_79.txt",
+    "hash_md5": "d4853e9dd2484200061908c4095d623b"
+  },
+  {
+    "text_id": "doc_80",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25547145.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6967,
+    "word_count": 910,
+    "text_sample": "SUPERVISOR, ACCOUNTANT\nProfessional Summary\nMotivated sales professional with 10+ years sales representative experience. Customer service and sales expert. Qualified with 10 plus years in\nfast-paced c",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_80.txt",
+    "hash_md5": "757427f9136ac1e1f3e402b0e9fb196a"
+  },
+  {
+    "text_id": "doc_81",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/12442909.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4884,
+    "word_count": 656,
+    "text_sample": "ACCOUNTANT\nSummary\nTo utilize my customer relations and management background to obtain a position with a company that places importance on efficiency and\nsuccess. \nEmploy natural leadership and inter",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_81.txt",
+    "hash_md5": "dd538f406e04f6fa141c440ba56cf4d1"
+  },
+  {
+    "text_id": "doc_82",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/87635012.pdf",
     "format": ".pdf",
     "language": "en",
     "length": 5561,
     "word_count": 731,
     "text_sample": "PRINCIPAL ACCOUNTANT\nSummary\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes.\nHi",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\87635012.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_124.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_82.txt",
     "hash_md5": "ab6ed89f59755f16ffe68ba6ae8d3bbe"
   },
   {
-    "text_id": "doc_125",
-    "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\98559931.pdf",
+    "text_id": "doc_83",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25867805.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4687,
+    "word_count": 629,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes. \nInsi",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_83.txt",
+    "hash_md5": "950989c3af37625284b56f7dbf843fc8"
+  },
+  {
+    "text_id": "doc_84",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/12065211.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5622,
+    "word_count": 783,
+    "text_sample": "SENIOR ACCOUNTANT\nProfessional Summary\nSenior accountant who completes accounting activities with accuracy and speed with extensive experience in full life cycle of general ledger\naccounting\nSkills\nAd",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_84.txt",
+    "hash_md5": "2fd2e1b9333535adf87d4caf36d564a2"
+  },
+  {
+    "text_id": "doc_85",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23636277.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6507,
+    "word_count": 859,
+    "text_sample": "ACCOUNTANT\nSummary\nTo achieve a job as an Accountant that utilizes my accounting, communication, analytical & leadership skills.\nHighlights\nMS Office (Excel, Word, PowerPoint), SAP R/3, Adobe Reader, ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_85.txt",
+    "hash_md5": "f643ac16cba781062c9f6bc3b1bce255"
+  },
+  {
+    "text_id": "doc_86",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/18365791.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 1641,
+    "word_count": 205,
+    "text_sample": "ACCOUNTANT\nSummary\nSelf-motivated \nAccountant\n â€‹\n \nÂ offering a strong work ethic and determination to complete tasks in a timely manner. Accurate and detail-\noriented with extensive bookkeeping and",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_86.txt",
+    "hash_md5": "0471e32b7de5a23e2d719e25b2f73e4c"
+  },
+  {
+    "text_id": "doc_87",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/13072019.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6155,
+    "word_count": 830,
+    "text_sample": "PROJECT ACCOUNTANT\nCareer Focus\nDedicated and focused \nprofessional\n \nwho excels at prioritizing, completing multiple tasks simultaneously and following through to achieve project\ngoals. Seeking a rol",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_87.txt",
+    "hash_md5": "48e9ad193cc3ff6095f58f9fa9809f43"
+  },
+  {
+    "text_id": "doc_88",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/26065877.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5050,
+    "word_count": 651,
+    "text_sample": "SENIOR ACCOUNTANT\nhttps://www.linkedin.com/in/angelo-bennett-a2b638106\nProfessional Summary\nTalented Senior Accountant highly effective at solving routine and critical issues across all operational le",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_88.txt",
+    "hash_md5": "d563782124aefeab8baff44ce8167581"
+  },
+  {
+    "text_id": "doc_89",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23139819.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6832,
+    "word_count": 863,
+    "text_sample": "ACCOUNTANT\nSummary\nAccomplished professional with exceptional skills developed in diverse and demanding business settings, delivering outstanding operational and\nfinancial performance. Has comprehensi",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_89.txt",
+    "hash_md5": "843bb57ac496db487c28af9a7c928616"
+  },
+  {
+    "text_id": "doc_90",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/28359817.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5983,
+    "word_count": 857,
+    "text_sample": "ACCOUNTANT\nSummary\nTo obtain a challenging and rewarding accounting position that will permit the use of my skills, knowledge and education to maximize my full\npotential while developing additional kn",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_90.txt",
+    "hash_md5": "9505318f236d22a8ac4ec50aafff5f50"
+  },
+  {
+    "text_id": "doc_91",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/11759079.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5986,
+    "word_count": 849,
+    "text_sample": "SENIOR ACCOUNTANT\nExperience\nCompany Name\n \nJune 2011\n \nto \nCurrent\n \nSenior Accountant\n \nCity\n \n, \nState\nPrepare quarterly and annual financial statements for 17 multi-family communities for distribu",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_91.txt",
+    "hash_md5": "990a195961dae687294467974bc4e543"
+  },
+  {
+    "text_id": "doc_92",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23513618.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5839,
+    "word_count": 761,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nResults-oriented and organized bilingual accounting and finance professional with 10 + years extensive and diverse accounting, auditing, and\nfinance experience. \nExperi",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_92.txt",
+    "hash_md5": "9ac28ef9c2ad3f8e4d8e4fd9e53cbf75"
+  },
+  {
+    "text_id": "doc_93",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/17556527.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 8216,
+    "word_count": 1147,
+    "text_sample": "ACCOUNTANT\nSummary\nGeneral accounting procedures ***Accounts Payables * Costing ** Billing & Accounts Receivables * Cash Management * Bank Reconciliation\n***Payroll Management * Finalisation of accoun",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_93.txt",
+    "hash_md5": "17d4246929727e1ce98bb369395b745e"
+  },
+  {
+    "text_id": "doc_94",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/20345168.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 3632,
+    "word_count": 467,
+    "text_sample": "STAFF ACCOUNTANT\nSummary\nSkilledÂ Accountant successful at managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of\naccounting software and processes.Â Addi",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_94.txt",
+    "hash_md5": "3f116f4b821ea88d70da5b204a7d4216"
+  },
+  {
+    "text_id": "doc_95",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25462793.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 3502,
+    "word_count": 452,
+    "text_sample": "ACCOUNTANT\nSummary\nAccountant with over a decade of diverse professional experience including corporate and small business accounting, tax preparation and\naccounting services. \nDedicated and reliable ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_95.txt",
+    "hash_md5": "b02f5c9c7c11c8a9125e1de8b1d22d7d"
+  },
+  {
+    "text_id": "doc_96",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/82649935.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5087,
+    "word_count": 696,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\nA highly competent, motivated, reliable and result-driven Accountant with extensive experience supporting the finance needs of the organization. A\nself-starter and team playe",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_96.txt",
+    "hash_md5": "b0408e7228e8b835fd9e319e8a595adf"
+  },
+  {
+    "text_id": "doc_97",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/37370455.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5578,
+    "word_count": 735,
+    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Capable Accountant successful at\nmanaging multiple projects and co",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_97.txt",
+    "hash_md5": "de52d1bd007178002e97298fb8cb227b"
+  },
+  {
+    "text_id": "doc_98",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23438112.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4935,
+    "word_count": 636,
+    "text_sample": "SENIOR ACCOUNTANT\nProfessional Summary\nDetail-oriented Accountant with 11 years effectively maintaining accurate accounting information for large-scale financial organizations.\nSkills\nStrong communica",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_98.txt",
+    "hash_md5": "902bb229a507edb065abca94fbaf7161"
+  },
+  {
+    "text_id": "doc_99",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/53640713.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 11712,
+    "word_count": 1581,
+    "text_sample": "ACCOUNTANT\nSummary\nCurrently looking for Long Term/Permanent/Contract Opportunity Financial Statement \nManagement Reporting \nCost Accounting Asset\nManagement \nBudgeting & forecasting \nCash Flow Manage",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_99.txt",
+    "hash_md5": "284e9ab470a88bf73931967b7404e2af"
+  },
+  {
+    "text_id": "doc_100",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/78403342.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6394,
+    "word_count": 867,
+    "text_sample": "ACCOUNTANT\nSummary\nSelf-motivated accountant \noffering a strong work ethic and determination to complete tasks in a timely manner. Accurate and detail-oriented with\nextensive auditing and finance know",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_100.txt",
+    "hash_md5": "e3a85ca9bb60f3b29bea7291e39ca553"
+  },
+  {
+    "text_id": "doc_101",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/25935030.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5583,
+    "word_count": 750,
+    "text_sample": "ACCOUNTANT\nSummary\nReliable Customer Service Representative with extensive track record in demanding sales and account management environments.\nPersonable and responsible Cashier with 2 years in retai",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_101.txt",
+    "hash_md5": "a9ec18d1c16dbf6600bacfada9d4736e"
+  },
+  {
+    "text_id": "doc_102",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/21031285.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5680,
+    "word_count": 759,
+    "text_sample": "ACCOUNTANT\nHighlights\nMicrosoft Office : Intermediate in all the Microsoft Office components( Excel, Word, PowerPoint, Outlook and Access); Very familiar with (\nMacros, V-look ups, SQL, calculating fo",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_102.txt",
+    "hash_md5": "305a13eb2a6db1225d55a2040baaca24"
+  },
+  {
+    "text_id": "doc_103",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23246831.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5636,
+    "word_count": 693,
+    "text_sample": "BILLING ACCOUNTANT\nSummary\nDetail-oriented billing professional with 11+ years experience applying exceptional customer service and resolving complex billing issues.\nHighlights\nSelf-starter\nProblem re",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_103.txt",
+    "hash_md5": "b3015344968e6daf893b3575f3ea0647"
+  },
+  {
+    "text_id": "doc_104",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/20624984.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4820,
+    "word_count": 644,
+    "text_sample": "ACCOUNTANT\nSummary\nFinancial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Capable Accountant successful at\nmanaging multiple projects and co",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_104.txt",
+    "hash_md5": "bf8845ad6b84e1cdbaa473007d154c5b"
+  },
+  {
+    "text_id": "doc_105",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/29050809.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 9078,
+    "word_count": 1201,
+    "text_sample": "ACCOUNTANT II\nSummary\nA Professional Accountant with more than 10 years of full-range, progressive accounting experience in general accounting and financial reporting. I\nhave a solid understanding of ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_105.txt",
+    "hash_md5": "64a34760aa62a7011d33314a50ec9abe"
+  },
+  {
+    "text_id": "doc_106",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/42487883.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4929,
+    "word_count": 658,
+    "text_sample": "ACCOUNTANT\nSummary\nA detail oriented, efficient accountant that excels in managing multiple tasks in fast paced environments.Â  A proven track record in meeting\ndeadlines, streamlining processes and p",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_106.txt",
+    "hash_md5": "30b8b7a1c683235fa25a513cf76e9b6d"
+  },
+  {
+    "text_id": "doc_107",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/38847011.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6588,
+    "word_count": 885,
+    "text_sample": "STAFF ACCOUNTANT\nProfessional Profile\nTo gain payroll skills\nQualifications\nDeltek Time and Expense 8.1; Costpoint 6.1; ADP\nEnterprise HR 5.0; ADP 5.30; eTime 3A; Ceridian; SAP\nEquity Edge, Acuity 4.1",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_107.txt",
+    "hash_md5": "e3e778dce2ab4d049353a48f16b84f93"
+  },
+  {
+    "text_id": "doc_108",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/34816637.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5137,
+    "word_count": 710,
+    "text_sample": "STAFF ACCOUNTANT\nSkills\nIncome Statement, Balance Sheet, Budget expense vs. Actual Expense, when necessary prepare Income Statements for Special Events \nYearly:\nCompiles information and Assists in pre",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_108.txt",
+    "hash_md5": "04deda8758da400b74666bcca4d04c2d"
+  },
+  {
+    "text_id": "doc_109",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/14126433.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6384,
+    "word_count": 823,
+    "text_sample": "SUPERVISOR ACCOUNTANT\nProfessional Summary\nAbility to work in a fast paced, deadline driven environment, independently or as a team.\nCore Qualifications\nMicrosoft Office, advanced Excel, PowerPoint, M",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_109.txt",
+    "hash_md5": "c1172dacc7877afb72ca1a013fad5b83"
+  },
+  {
+    "text_id": "doc_110",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/37997506.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 7828,
+    "word_count": 1022,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nAccountant with more than 8 years accounting experience with profit making ,non for profit and non-governmental organizations (NGOs). Possess\nsolid knowledge of GAAP, G",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_110.txt",
+    "hash_md5": "2fd93fe38bc9a104bfb369cdaa1ae6ac"
+  },
+  {
+    "text_id": "doc_111",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/23734441.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6277,
+    "word_count": 848,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nSkills\nWork History\n06/2012\n \nto \nCurrent\nAccountant\n \nCompany Name\n \nâ€“ \nCity\n \n, \nState\n \nI have a practical knowledge and a thorough understanding of the principles",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_111.txt",
+    "hash_md5": "1cdd971b2f0db82e96c266b4463b73ee"
+  },
+  {
+    "text_id": "doc_112",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/18669563.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4357,
+    "word_count": 594,
+    "text_sample": "PROJECT ACCOUNTANT\nProfessional Summary\nObtain a position in a professional organization where I can apply my skills and loyalty in exchange for career guidance, training and opportunity\nfor advanceme",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_112.txt",
+    "hash_md5": "a59746d3beb0f85266675bdfb4c4b702"
+  },
+  {
+    "text_id": "doc_113",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/98559931.pdf",
     "format": ".pdf",
     "language": "en",
     "length": 5880,
     "word_count": 833,
     "text_sample": "PAYROLL ACCOUNTANT\nSummary\nHas a strong work ethic with over 7+ years working in a fast paced environment providing high level support for senior management and various\ndepartment teams. Extremely exp",
-    "metadata": {
-      "source": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../data\\ACCOUNTANT\\98559931.pdf"
-    },
-    "extended_path": "E:\\Documents\\MY PROJECT AI\\NLP\\les_agents\\core\\../output\\agent1\\extracted\\doc_125.txt",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_113.txt",
     "hash_md5": "bc8a1cd650b66b13964f5b66d5631a85"
+  },
+  {
+    "text_id": "doc_114",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/50222417.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 8688,
+    "word_count": 1155,
+    "text_sample": "STAFF ACCOUNTANT\nProfessional Summary\nI am currently a graduate student in Masters of Science in Finance Management and IT and a CPA candidate with expected completion by the\nend of 2017. I am an Acco",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_114.txt",
+    "hash_md5": "f523473b19fc2d8c8b55e1daf0c8ab89"
+  },
+  {
+    "text_id": "doc_115",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/15363277.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 6743,
+    "word_count": 928,
+    "text_sample": "ACCOUNTANT\nSummary\nSenior-Level IT Finance Management Professional Highly knowledgeable, dedicated and ethical Senior-Level IT Management Professional,\ncredited with 20 years of expertise in all facet",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_115.txt",
+    "hash_md5": "1089e27070e2cac2e63237caa6e8ac2f"
+  },
+  {
+    "text_id": "doc_116",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/26975573.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 8580,
+    "word_count": 1061,
+    "text_sample": "STAFF ACCOUNTANT\nSummary\nEXPERIENCED ACCOUNTANT with more than 15 years of accounting and financial analysis experience. \nExpertise in budgeting and economic\nanalysis, financial reporting, and resourc",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_116.txt",
+    "hash_md5": "9691ddfae0a8701d8b412ce6b4c48178"
+  },
+  {
+    "text_id": "doc_117",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/28298773.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 4932,
+    "word_count": 664,
+    "text_sample": "STAFF ACCOUNTANT\nSummary\nProfessional Accountant and Bookkeeper with 12 years of experience with accounts receivable and payable. \nDetail-oriented bookkeeping\nprofessional with 3+ years experience app",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_117.txt",
+    "hash_md5": "1f155a689bd3e2dac3dc053a23fd2221"
+  },
+  {
+    "text_id": "doc_118",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/18635654.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 3363,
+    "word_count": 449,
+    "text_sample": "GENERAL ACCOUNTANT\nProfessional Summary\nI have around 6 years experiences in the field of Accounting & banking works, with Egyptians and foreign companies, I'm really honored to\nintroduce myself as a ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_118.txt",
+    "hash_md5": "68ffd2a2e2788cee607e290e3a968815"
+  },
+  {
+    "text_id": "doc_119",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/27980446.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5362,
+    "word_count": 710,
+    "text_sample": "ACCOUNTANT\nSummary\nAccounting professional with twenty years of experience in inventory and manufacturing accounting. \nAbility to fill in at a moment's notice, quickly\nmastering new systems, processes",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_119.txt",
+    "hash_md5": "896a7b0d36e70436b62ba0724b30dcb8"
+  },
+  {
+    "text_id": "doc_120",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/59403481.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5839,
+    "word_count": 766,
+    "text_sample": "ACCOUNTANT\nProfessional Summary\nI am an enthusiastic, honest, dedicated and professional individual who has integrity and an ambition to succeed in any given environment. Although\nI have extensive exp",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_120.txt",
+    "hash_md5": "b0abc9d55afec86e00baed13d25a7b8f"
+  },
+  {
+    "text_id": "doc_121",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/63137898.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5398,
+    "word_count": 789,
+    "text_sample": "ACCOUNTANT\nSummary\nFlexible bookkeeper/ accountant who adapts seamlessly to constantly evolving accounting processes and technologies.\nHighlights\nAccount reconciliations\nAccounts Payable/Receivable \nC",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_121.txt",
+    "hash_md5": "f64d0d95de69f6af760ecc3c77c1ceb4"
+  },
+  {
+    "text_id": "doc_122",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/19446337.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5847,
+    "word_count": 747,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\nWell-qualified and detail-oriented Accounting Professional with over 3 years of successful experience in positions of increasing responsibilities and\nduties.Capable of managi",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_122.txt",
+    "hash_md5": "16c43e952d903529659dc507c7cf2973"
+  },
+  {
+    "text_id": "doc_123",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/78257294.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 8591,
+    "word_count": 1104,
+    "text_sample": "SENIOR ACCOUNTANT\nSummary\nSEASONED PROFESSIONAL WITH A PROVEN ABILITY TO PERFORM CRITICAL ACCOUNTING FUNCTIONS TO MEET\nBUSINESS NEEDS AND ENSURE REGULATORY COMPLIANCE FOR CORPORATIONS IN ENERGY INDUST",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_123.txt",
+    "hash_md5": "3c8d8a55b5a857ac69182a87d1ab8e0e"
+  },
+  {
+    "text_id": "doc_124",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/14449423.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 7580,
+    "word_count": 982,
+    "text_sample": "STAFF ACCOUNTANT\nProfessional Profile\nTo advance in professional and personal experiences within Finance, Tax Accounting and Management To obtain a Staff Accountant position that\nwill enable me to per",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_124.txt",
+    "hash_md5": "e230fd746842b27c03bfcdf3900a537b"
+  },
+  {
+    "text_id": "doc_125",
+    "source": "/NLP-Dataset-Intelligence-Engine/core/../data/ACCOUNTANT/13491889.pdf",
+    "format": ".pdf",
+    "language": "en",
+    "length": 5145,
+    "word_count": 687,
+    "text_sample": "ACCOUNTANT\nSummary\nResults-oriented accountant with strong work ethic and over four years of experience.Â \n Successful at managing multiple projects and consistently\nmeeting deadlines under pressure. ",
+    "metadata": {},
+    "extended_path": "/NLP-Dataset-Intelligence-Engine/core/../output/agent1/extracted/doc_125.txt",
+    "hash_md5": "405b194b2bede502f93448e82c72cb05"
   }
 ]

@@ -1,317 +1,137 @@
 ACCOUNTANT
-Professional Profile
-Certified Accountant with more than 10 years experience working with company financial statements.
-Vast experience in preparing tax returns.
-Ability to critically review financial statements
-Highly motivated manager with excellent administrative, organizational and communication skills.
-Reliable person with more than 20 years work experience.
+Summary
+Financial Accountant specializing in financial planning, reporting and analysis in both private and public sectors.Capable Accountant successful at
+managing multiple projects and consistently meeting deadlines under pressure. Extensive knowledge of accounting software and processes.
+Detail-oriented bookkeeping professional with 3+ years experience applying financial and managerial accounting practices.
 Highlights
-Professional Accountant
-Tax Auditing
-Proficient in Microsoft office
-Management expert
-General and tax accounting
-Expert in taxation
-Skills
-Good Communication
-Customer Service
-Problem Solver
-Team work
-IT Skill
-Proficient in Quickbooks
+Advanced Microsoft Office - Excel, Word, Power Point,
+Accounting software - SAP Fico, SAP BPC, Hyperion, AS 400, Acc Pac, iScala
+AR / Credit System - CTOS, Polymath, SAP Copa
+Languages - Bahasa Malaysia & English
+Financial statement analysis
+Budget forecasting expertise
+Account reconciliation expert
+Experienced with VBA programming
+Adobe software proficiency
+General ledger accounting
+Flexible team player
+Advanced computer proficiency (PC and Mac)
 Accomplishments
-Setup a large taxpayer unit which collected over 70% of domestic taxes revenue.
-Increased revenue collection by 20% over a period of two years.
-Lead team that introduced the Tax Identification Number (TIN).
-Developed a new process for employee evaluation which resulted in marked performance improvement.
-Developed an enforcement process that improved revenue collection.
-Improved customer relations.
+Formally recognized for excellence achieved in financial analysis, budgeting and forecasting.
+ General Ledger Accounts
+ Â 
+Maintained accurate accounts including cash, inventory, prepaid, fixed assets, accounts payable, accrued expenses and line of credit
+transactions.
 Experience
 Accountant
  
-Jun 2013
+07/2012
  
 to 
-Nov 2013
+08/2015
  
 Company Name
+Industry : Financial Services
+Monthly Salary: MYR 7,300
+Daily operations, development and improvement of accounting processes - budget preparation, balance sheet, accounts receivables and
+payable transactions, payments and credit control.
+Preparation of all financial and management reporting and budgeting.
+Ensure an accurate and timely monthly, quarterly and year end close.
+Monitoring of financial and treasury functions including funds management, cash flow planning and projection, Draft full set audited financial
+statements and attend to all audit queries/issues.
+Responsible for company tax computation, tax compliance and tax planning.
+Responsible for GST implementation and quarterly submission.
+Liaise with auditors, tax agents, company secretary, bankers, external IT programmer and other local government authorities.
+Responsible for implementation of new accounting system, HSBC online banking, CTOS and Polymath contract system (credit application,
+reports, statement and etc) Responsible for withholding tax, calculation and allocation of cost sharing and intercompany billing.
+Review, follow up and closely monitor bad debts report.
+Provide training to new and existing staff as needed.
+Assistant Finance Manager
  
-ï¼​ 
-City
- 
-, 
-State
-Performed debit, credit and total accounts on computer using specialized accounting software.
-Managed accounting operations, accounting close, account reporting and reconciliations.
-Received, recorded, and banked cash, checks, and vouchers as well as reconciled records of bank transactions.
-Assisted the Managing Director with the production of the monthly financial and management reports.
-Prepared financial and regulatory reports required by boards of directors.
-Commissioner of Taxes
- 
-Apr 2011
+05/2005
  
 to 
-Apr 2012
+07/2012
  
 Company Name
+Industry : Manufacturing & General Trading
+Salary MYR 5,300
+Managing subsidiaries month end closing process and consolidation as well reviewing to ensure accuracy, completeness and meeting
+deadline given by Group Head Office (Sime Darby Berhad).
+Preparation, reviewing and timely submission of monthly, quarterly and annual Financial Reporting for subsidiary company.
+Responsible for the preparation of yearly budget for subsidiary as well consolidation of the Budget Report for the Division.
+Implementation of new financial consolidation system (BPC-SAP) for the Division, provide training, support and maintenance for local and
+overseas subsidiary companies.
+Responsible for data mapping and testing.
+Prepare draft statutory accounts and attend to statutory audit issues.
+Credit control and follow up on outstanding collection.
+Treasury - trade finance, banking facilities, monitoring Bankers Acceptance, bank guarantees and cash flow monitoring.
+Liaise with external auditor, company secretary, bankers, tax agents, lawyers and government authorities.
+Ensure company's tax computation and submission is in order and made in a timely manner.
+Lead the team, supervise and monitor accounts staff on closing of monthly management accounts.
+Oversees, review and resolve all matters/problems in relation to accounts and taxation.
+Accounts Executive Junior Executive
  
-ï¼​ 
-City
- 
-, 
-State
-Managed over 80 staff responsible for the collection of domestic revenue
-Managed the formulation and implementation of the annual operational plan and budget of the domestic taxes department
-Prepared and managed the annual budget of the department
-Formulated policy objectives and strategy of the department
-Deputy Commissioner of Taxes
- 
-Apr 2007
+01/2000
  
 to 
-Apr 2011
+05/2005
  
 Company Name
- 
-ï¼​ 
-City
- 
-, 
-State
-Ensured that the Large Taxpayer Unit (LTU) maximises revenue collections
-Managed and oversee the work of the LTU
-Made monthly reports summerising progress against plans and account for variations
-Established and reported trends in compliance and liaised with technical services unit to develop procedures or legal changes to counter
-threats to revenue
-Liaised with other government departments and private institutions to establish arrangements for collection, collation and exchange of
-relevant data
-Conducted performance appraisals on LTU staff
-Inspector of Taxes
- 
-Jan 2003
- 
-to 
-Apr 2007
- 
-Company Name
- 
-ï¼​ 
-City
- 
-, 
-State
-Conducted tax audits on taxpayers.
-Produced tax audit reports.
-Ensured taxpayers compliance with payment and filing obligation.
-Advised taxpayers on tax issues.
-Assistant Inspector of Taxes
- 
-May 1999
- 
-to 
-Dec 2002
- 
-Company Name
- 
-ï¼​ 
-City
- 
-, 
-State
-Planned and executed enforcement activities.
-Inspected tax returns and carryout desk audits.
-Prepared and issued tax assessments to taxpayers.
-Tax Officer
- 
-Feb 1997
- 
-to 
-Apr 1999
- 
-Company Name
- 
-ï¼​ 
-City
- 
-, 
-State
-Ensured tax returns are processed efficiently.
-Maintained and up to date records of taxpayers' liability and payments.
-Senior Tax Clerk
- 
-Dec 1991
- 
-to 
-Jan 1997
- 
-Company Name
- 
-ï¼​ 
-City
- 
-, 
-State
-Maintained taxpayer files.
-Issued tax clearance certificates.
-Provided first point of contact for taxpayers requiring assistance.
+Industry: General Trading
+Industry: General Trading
+Salary MYR 2,800
+Prepare full set of accounts (GL, AR, AP), financial statement, monthly sales analysis, management report, daily and monthly cash flow,
+payroll for management staff.
+Month end closing and reconcile of financial accounts, generating daily invoices and monthly intercompany billing and reconciliation.
+Supervise Accounts Payable and Receivable Officer.
+Reconcile bank statement, apply and monitor trade finance facilities (banker acceptance and letter of credit).
 Education
-Certificate
+Bachelor of Science
  
-, 
-Management
+: 
+Finance
  
-2009
+1997
  
-HMRC Staff College
+Oklahoma State University
  
-ï¼​ 
 City
  
 , 
 State
  
 , 
-United Kingdom
-Leadership and management skills
-Self-awareness and impact
-Communication and presentation skills
-Working collaboratively for improved performance
-Managing performance
-Managing change
-Getting more for less
-Delivering better compliance
-Engaging with customers for improved performance
-International tax and frontiers issues
-Human resource management
-Certificate
+United States
  
-, 
-Management
+GPA: 
+GPA: 2.49/4
+CGPA: 2.49/4
+Diploma
  
-2007
+: 
+Banking 
+1995
  
-Management Institute for National Development (MIND)
+Mara Institute of Technology (UITM)
  
-ï¼​ 
-City
- 
-, 
-Jamaica
-Management development and organizational development.
-Understanding difference and learning about others.
-Interpersonal skills, team skills and processes, leadership and performance management.
-Systems thinking, continuous improvement, business planning and presentation skills.
-Commonwealth perspective; tax administration module and best practice design for tax.
-Risk management and strategic planning.
-Tax compliance administration, audit case selection and risk based auditing.
-Planning investigations/large company investigations and cost benefit analysis.
-Value added taxes.
-Management of disputes.
-Tax evasion/avoidance and underground economy/money laundering.
-Fraudulent transactions.
-Issues relating to multinational corporates expatriate employees.
-Certificate
- 
-, 
-Taxation
- 
-2004
- 
-HMRC Staff College
- 
-ï¼​ 
 City
  
 , 
 State
  
 , 
-United Kingdom
-Personal development 
-Â 
-Self-awareness and impact.
-Communication and presentation skills.
-Engagement with the taxpayer
- Â 
-Customer focus.
-Business tax interventions.
-Personal tax interventions.
-Accounts examination.
-Case selection and risk analysis.
-Techniques for collecting returns and payments.
-Compliance strategy 
-Â 
-Special investigations and civil investigations of fraud.
-Understanding avoidance.
-Criminal investigations in practice.
-Presentation skills 
-Â 
-Project and team working.
-Tribunals including appeals, reviews and evidence.
-International taxation 
-Â 
-Transfer pricing.
-Tax treaties.
-Exchange of information.
-Taxation of e-commerce
-Computer record examination.
-Association of Certified Chartered Accountants
- 
-, 
-Accountancy
- 
-2002
- 
-Kaplan Financial (FTC)
- 
-ï¼​ 
-City
- 
-, 
-State
- 
-, 
-United Kingdom
-Management Accounting
-Financial Accounting
-Financial Management
-Taxation
-Audit and Assurance
-Business Analysis
-Association of Accounting Technicians
- 
-, 
-Accounting
- 
-1998
- 
-Management Development Institute
- 
-ï¼​ 
-City
- 
-, 
-State
- 
-, 
-Gambia
-Preparing Financial Statements
-Budgeting
-Financial Reporting
-Report Writing
-Cash Management
-Risk Management
-Professional Ethics
-Certifications
-Certificate:Achieving Management Potential
-Certificate: Taxation
-Certificate: Management Development
-Languages
-English
-Affiliations
-Association of Certified Chartered Accountants (UK)
-Association of Accounting Technicians(UK)
+Malaysia
+CGPA 3.35/4
 Personal Information
-Date of Birth: February 17th 1971
-Sex: Female
-Status: Married
+Expected Salary : MYR 7,000
+Age : 41
+Preferred Work Location : Selangor
+I'm independent, fast learner, hardworking, good communication skill and have leadership qualities. Analytical with an eye for details.
+Skills
+accounting, Accounting software, accounting system, Accounts Payable and Receivable, accounts receivables, AP, AR, AS 400, balance sheet,
+banking, billing, budget preparation, budgeting, Budget, cash flow, closing, Cost Accounting, Credit, English 
+9, external auditor, Finance, Financial,
+Financial Accounting, financial and management, Financial Reporting, financial statements, funds, GL, government, Hyperion, local government,
+Managing, Excel, Microsoft Office, Office, Power Point, Word, month end closing, payroll, processes, programmer, reporting, sales analysis,
+SAP, statutory accounts, tax compliance, tax planning, tax, Treasury, Written

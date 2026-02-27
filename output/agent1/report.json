@@ -1,21 +1,22 @@
 {
   "agent": "TextIngestionAgent",
-  "timestamp": "2026-02-25T21:32:56.325786",
+  "timestamp": "2026-02-27T08:41:02.178392",
   "stats": {
     "total_docs": 126,
     "languages": [
-      "fr",
+      "en",
+      "cy",
       "ar",
-      "ca",
-      "en"
+      "ca"
     ],
     "formats": [
-      ".csv",
       ".json",
-      ".pdf"
+      ".pdf",
+      ".csv",
+      ".png"
     ],
     "duplicates": 2,
-    "avg_length": 87950,
-    "total_size_mb": 75.884
+    "avg_length": 87947,
+    "total_size_mb": 79.705
   }
 }
