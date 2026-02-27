@@ -3,7 +3,9 @@ from pipeline.graph import build_graph
 def run_pipeline():
     graph = build_graph()
 
-    initial_state = {}
+    initial_state = {
+    "raw_docs": []
+    }
     final_state = graph.invoke(initial_state)
 
     print("The pipeline is done")
